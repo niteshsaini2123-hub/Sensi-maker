@@ -1,0 +1,2718 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-WGb3YzZQwZ/XTr6oPiJSTJgD3ouwPo25+ZTjL/azt9U=' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co; base-uri 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; media-src 'none'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SNSI MAKER — Free Fire Sensitivity Settings for Every Phone</title>
+<meta name="description" content="Find Free Fire sensitivity settings for your phone. Search Samsung, Vivo, OPPO, Realme, Redmi, Xiaomi, POCO, iQOO, OnePlus, Motorola, TECNO, Infinix, Nothing and Apple models.">
+<meta name="theme-color" content="#04060a">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SNSI MAKER">
+<meta property="og:title" content="SNSI MAKER — Free Fire Sensitivity Settings for Every Phone">
+<meta property="og:description" content="Search your phone model and copy Free Fire sensitivity values, or build your own in the custom maker.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzlmZjE0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTRjOGZmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzA0MDYwYSIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iMTYiIHI9IjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIyLjUiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTYgM3Y2TTE2IDIzdjZNMyAxNmg2TTIzIDE2aDYiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@600;800;900&display=swap">
+<style>
+/* ==========================================================================
+   SNSI MAKER — Premium gaming neon UI
+   Mobile-first. Tokens first, then base, layout, components, pages.
+   ========================================================================== */
+:root {
+  --bg: #04060a;
+  --bg-2: #080c12;
+  --panel: #0b1118;
+  --panel-2: #111a25;
+  --line: rgba(140, 190, 255, .13);
+  --line-g: rgba(57, 255, 20, .32);
+  --text: #e9f1f8;
+  --muted: #8fa2b8;
+  --dim: #62768c;
+  --green: #39ff14;
+  --green-2: #19d36b;
+  --blue: #14c8ff;
+  --blue-2: #2f6bff;
+  --amber: #ffb224;
+  --red: #ff5577;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --font-display: 'Orbitron', 'Exo 2', system-ui, sans-serif;
+  --font: 'Exo 2', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --glow-g: 0 0 0 1px rgba(57, 255, 20, .38), 0 0 24px rgba(57, 255, 20, .22);
+  --glow-b: 0 0 0 1px rgba(20, 200, 255, .38), 0 0 24px rgba(20, 200, 255, .22);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background: var(--bg); color: var(--text);
+  font: 400 16px/1.6 var(--font); overflow-x: hidden;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(900px 520px at 88% -8%, rgba(20, 200, 255, .15), transparent 60%),
+    radial-gradient(760px 520px at -10% 8%, rgba(57, 255, 20, .11), transparent 60%);
+}
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .028) 1px, transparent 1px);
+  background-size: 46px 46px;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+}
+main { flex: 1; outline: none; }
+img, svg { max-width: 100%; }
+a { color: var(--blue); text-decoration: none; }
+a:hover { color: #7be4ff; }
+h1, h2, h3 { margin: 0; line-height: 1.2; }
+p { margin: 0 0 1rem; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+::selection { background: rgba(57, 255, 20, .3); }
+[hidden] { display: none !important; }
+
+.container { width: min(1180px, 100% - 2rem); margin-inline: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip-link { position: absolute; left: 1rem; top: -3rem; z-index: 200; background: var(--green); color: #031003; padding: .6rem 1rem; border-radius: 8px; font-weight: 700; }
+.skip-link:focus { top: .6rem; }
+.muted { color: var(--muted); }
+.ic { width: 1.15em; height: 1.15em; flex: none; vertical-align: -0.2em; }
+.eyebrow { font: 700 .72rem/1 var(--font-display); letter-spacing: .28em; color: var(--green); text-transform: uppercase; margin-bottom: .8rem; text-shadow: 0 0 14px rgba(57, 255, 20, .55); }
+
+/* ---------- Header ---------- */
+.site-header { position: sticky; top: 0; z-index: 100; background: rgba(4, 6, 10, .78); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.site-header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: linear-gradient(90deg, transparent, var(--green), var(--blue), transparent); opacity: .55; }
+.header-row { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 1rem; }
+.logo { display: inline-flex; align-items: center; gap: .6rem; color: var(--text); font: 900 1.05rem/1 var(--font-display); letter-spacing: .12em; }
+.logo:hover { color: var(--text); }
+.logo-mark { width: 30px; height: 30px; filter: drop-shadow(0 0 8px rgba(57, 255, 20, .6)); }
+.logo b { background: linear-gradient(90deg, var(--green), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nav-toggle { display: inline-grid; place-items: center; width: 44px; height: 44px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; color: var(--text); }
+.nav { position: absolute; left: 0; right: 0; top: 64px; display: none; flex-direction: column; gap: .25rem; padding: .75rem 1rem 1rem; background: rgba(4, 6, 10, .97); border-bottom: 1px solid var(--line); }
+.nav.open { display: flex; animation: fadeDown .25s ease; }
+.nav a { color: var(--muted); font-weight: 600; letter-spacing: .04em; padding: .8rem 1rem; border-radius: 10px; }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--green); background: rgba(57, 255, 20, .07); }
+.demo-bar { background: linear-gradient(90deg, rgba(255, 178, 36, .14), rgba(255, 178, 36, .05)); border-bottom: 1px solid rgba(255, 178, 36, .35); color: #ffd488; font-size: .85rem; padding: .5rem 0; }
+.demo-bar b { color: var(--amber); letter-spacing: .08em; }
+
+/* ---------- Buttons / badges / chips ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 46px; padding: .65rem 1.35rem; border-radius: 12px; border: 1px solid transparent; font-weight: 700; letter-spacing: .04em; transition: transform .15s, box-shadow .2s, background .2s, border-color .2s; text-decoration: none; }
+.btn:active { transform: scale(.97); }
+.btn-primary { color: #031003; background: linear-gradient(135deg, var(--green), var(--green-2)); box-shadow: 0 0 22px rgba(57, 255, 20, .35); }
+.btn-primary:hover { color: #031003; box-shadow: 0 0 34px rgba(57, 255, 20, .6); transform: translateY(-1px); }
+.btn-blue { color: #02121a; background: linear-gradient(135deg, var(--blue), #4b8bff); box-shadow: 0 0 22px rgba(20, 200, 255, .3); }
+.btn-blue:hover { color: #02121a; box-shadow: 0 0 34px rgba(20, 200, 255, .55); transform: translateY(-1px); }
+.btn-ghost { color: var(--text); background: rgba(255, 255, 255, .03); border-color: var(--line); }
+.btn-ghost:hover { color: var(--green); border-color: var(--line-g); background: rgba(57, 255, 20, .06); }
+.btn-danger { color: #ffc2cd; background: rgba(255, 85, 119, .08); border-color: rgba(255, 85, 119, .4); }
+.btn-danger:hover { background: rgba(255, 85, 119, .18); color: #fff; }
+.btn-sm { min-height: 38px; padding: .4rem .85rem; font-size: .88rem; border-radius: 10px; }
+.btn[disabled] { opacity: .5; cursor: not-allowed; transform: none; box-shadow: none; }
+.btn.copied { background: rgba(57, 255, 20, .15); color: var(--green); border-color: var(--green); box-shadow: var(--glow-g); }
+.icon-btn { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: transparent; border: 1px solid var(--line); color: var(--muted); }
+.icon-btn:hover { color: var(--text); border-color: var(--line-g); }
+
+.badge { display: inline-flex; align-items: center; gap: .3rem; padding: .18rem .6rem; border-radius: 99px; font: 700 .68rem/1.4 var(--font-display); letter-spacing: .12em; text-transform: uppercase; border: 1px solid; white-space: nowrap; }
+.badge-demo { color: var(--amber); border-color: rgba(255, 178, 36, .5); background: rgba(255, 178, 36, .1); }
+.badge-ok { color: var(--green); border-color: rgba(57, 255, 20, .5); background: rgba(57, 255, 20, .1); }
+.badge-cat { color: var(--blue); border-color: rgba(20, 200, 255, .4); background: rgba(20, 200, 255, .08); }
+.badge-off { color: var(--muted); border-color: var(--line); background: rgba(255, 255, 255, .03); }
+
+.chips { display: flex; gap: .5rem; overflow-x: auto; padding: .25rem 0 .6rem; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.chip { flex: none; min-height: 40px; padding: .35rem 1rem; border-radius: 99px; background: var(--panel); border: 1px solid var(--line); color: var(--muted); font-weight: 600; transition: all .2s; }
+.chip:hover { color: var(--text); border-color: var(--line-g); }
+.chip[aria-pressed="true"] { color: #031003; background: var(--green); border-color: var(--green); box-shadow: 0 0 18px rgba(57, 255, 20, .45); }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; padding: 3.2rem 0 2.6rem; text-align: center; isolation: isolate; }
+.hero::before { content: ""; position: absolute; left: 50%; top: 6%; width: min(620px, 90vw); aspect-ratio: 1; transform: translateX(-50%); z-index: -1; border-radius: 50%; border: 1px dashed rgba(57, 255, 20, .18); box-shadow: inset 0 0 80px rgba(20, 200, 255, .06); animation: spin 60s linear infinite; }
+.hero-title { font: 900 clamp(1.9rem, 8.2vw, 4rem)/1.1 var(--font-display); letter-spacing: .02em; text-transform: uppercase; margin-bottom: 1rem; text-shadow: 0 0 40px rgba(20, 200, 255, .25); }
+.hero-title span { background: linear-gradient(90deg, var(--green), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 16px rgba(57, 255, 20, .45)); animation: pulseGlow 3.6s ease-in-out infinite; }
+.hero-sub { max-width: 40rem; margin: 0 auto 1.8rem; color: var(--muted); font-size: 1.05rem; }
+.search-box { position: relative; max-width: 640px; margin: 0 auto; text-align: left; }
+.search-field { display: flex; align-items: center; gap: .5rem; padding: .4rem .4rem .4rem 1rem; background: rgba(11, 17, 24, .92); border: 1px solid var(--line-g); border-radius: 16px; box-shadow: var(--glow-g); transition: box-shadow .25s; }
+.search-field:focus-within { box-shadow: 0 0 0 2px var(--green), 0 0 36px rgba(57, 255, 20, .35); }
+.search-field .ic { color: var(--green); width: 1.4em; height: 1.4em; }
+.search-field input { flex: 1; min-width: 0; height: 48px; background: transparent; border: 0; outline: 0; font-size: 1.05rem; }
+.search-field input::placeholder { color: var(--dim); }
+.suggest { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + .5rem); margin: 0; padding: .4rem; list-style: none; background: #0a1017; border: 1px solid var(--line-g); border-radius: 14px; box-shadow: 0 20px 50px rgba(0, 0, 0, .6); max-height: 340px; overflow: auto; }
+.suggest li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem .9rem; border-radius: 10px; cursor: pointer; }
+.suggest li small { color: var(--dim); }
+.suggest li.active, .suggest li:hover { background: rgba(57, 255, 20, .1); color: var(--green); }
+.suggest li.empty { color: var(--muted); cursor: default; }
+.suggest li.empty:hover { background: none; color: var(--muted); }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.4rem; }
+.hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; max-width: 560px; margin: 2.2rem auto 0; }
+.stat { padding: .9rem .5rem; background: rgba(11, 17, 24, .7); border: 1px solid var(--line); border-radius: 14px; }
+.stat b { display: block; font: 800 1.5rem/1.1 var(--font-display); color: var(--green); text-shadow: 0 0 16px rgba(57, 255, 20, .5); }
+.stat span { font-size: .78rem; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+
+/* ---------- Sections / grids ---------- */
+.section { padding: 2.2rem 0; }
+.section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .75rem; margin-bottom: 1.3rem; }
+.section-head h2 { font: 800 clamp(1.3rem, 4.5vw, 1.9rem)/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .04em; }
+.section-head h2::after { content: ""; display: block; width: 56px; height: 3px; margin-top: .6rem; border-radius: 3px; background: linear-gradient(90deg, var(--green), var(--blue)); box-shadow: 0 0 14px rgba(57, 255, 20, .6); }
+.brand-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; }
+.brand-card { display: flex; align-items: center; gap: .8rem; padding: .9rem; background: linear-gradient(160deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); transition: transform .2s, border-color .2s, box-shadow .2s; }
+.brand-card:hover { color: var(--text); transform: translateY(-3px); border-color: var(--line-g); box-shadow: var(--glow-g); }
+.mono { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; font: 900 1.1rem/1 var(--font-display); color: var(--green); background: rgba(57, 255, 20, .08); border: 1px solid rgba(57, 255, 20, .35); }
+.brand-card:nth-child(even) .mono { color: var(--blue); background: rgba(20, 200, 255, .08); border-color: rgba(20, 200, 255, .35); }
+.brand-card strong { display: block; font-weight: 700; line-height: 1.2; }
+.brand-card small { color: var(--muted); }
+
+.phone-grid { display: grid; grid-template-columns: 1fr; gap: .9rem; }
+.phone-card { position: relative; display: flex; flex-direction: column; gap: .35rem; padding: 1.1rem; background: linear-gradient(160deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); overflow: hidden; transition: transform .2s, border-color .2s, box-shadow .2s; }
+.phone-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: linear-gradient(90deg, var(--green), var(--blue)); opacity: 0; transition: opacity .2s; }
+.phone-card:hover { color: var(--text); transform: translateY(-4px); border-color: var(--line-g); box-shadow: var(--glow-g); }
+.phone-card:hover::before { opacity: 1; }
+.pc-brand { font: 700 .7rem/1 var(--font-display); letter-spacing: .2em; text-transform: uppercase; color: var(--blue); }
+.phone-card h3 { font: 700 1.15rem/1.3 var(--font); }
+.pc-meta { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .3rem; }
+.pc-go { margin-top: auto; padding-top: .7rem; color: var(--green); font-weight: 700; font-size: .9rem; }
+
+.timeline { display: grid; gap: .8rem; }
+.update { display: grid; gap: .25rem; padding: 1rem 1.1rem 1rem 1.3rem; position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.update::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 3px; background: linear-gradient(var(--green), var(--blue)); box-shadow: 0 0 12px rgba(57, 255, 20, .6); }
+.update time { font: 700 .72rem/1 var(--font-display); letter-spacing: .14em; color: var(--green); }
+.update h3 { font-size: 1.05rem; }
+.update p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+.cta-band { position: relative; margin: 1rem 0 3rem; padding: 2rem 1.4rem; text-align: center; border-radius: 22px; background: linear-gradient(135deg, rgba(57, 255, 20, .10), rgba(20, 200, 255, .10)); border: 1px solid var(--line-g); box-shadow: var(--glow-g); }
+.cta-band h2 { font: 800 clamp(1.2rem, 4.6vw, 1.8rem)/1.2 var(--font-display); margin-bottom: .6rem; }
+.cta-band p { color: var(--muted); max-width: 36rem; margin: 0 auto 1.2rem; }
+
+/* ---------- Panels / forms ---------- */
+.page-head { padding: 2.2rem 0 1rem; }
+.page-head h1 { font: 900 clamp(1.6rem, 6vw, 2.6rem)/1.15 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
+.panel { padding: 1.2rem; background: linear-gradient(160deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-radius: var(--radius); }
+.notice { display: flex; gap: .7rem; padding: .9rem 1rem; border-radius: 12px; font-size: .92rem; border: 1px solid; margin-bottom: 1.2rem; }
+.notice-demo { color: #ffd488; background: rgba(255, 178, 36, .08); border-color: rgba(255, 178, 36, .4); }
+.notice-ok { color: #b7ffa8; background: rgba(57, 255, 20, .07); border-color: rgba(57, 255, 20, .4); }
+.notice-err { color: #ffc2cd; background: rgba(255, 85, 119, .08); border-color: rgba(255, 85, 119, .4); }
+.field { display: grid; gap: .4rem; margin-bottom: 1rem; }
+.field > span { font-size: .85rem; font-weight: 600; color: var(--muted); letter-spacing: .04em; }
+.field input, .field select, .field textarea, .toolbar input, .toolbar select { width: 100%; min-height: 46px; padding: .6rem .85rem; background: #070c12; border: 1px solid var(--line); border-radius: 10px; outline: 0; transition: border-color .2s, box-shadow .2s; }
+.field textarea { min-height: 110px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus, .toolbar input:focus, .toolbar select:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(57, 255, 20, .15); }
+.field small { color: var(--dim); }
+.field-check { display: flex; align-items: center; gap: .6rem; margin-bottom: 1rem; }
+.field-check input { width: 20px; height: 20px; accent-color: var(--green); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-error { color: #ffb3c0; background: rgba(255, 85, 119, .1); border: 1px solid rgba(255, 85, 119, .4); padding: .6rem .8rem; border-radius: 10px; font-size: .9rem; margin: 0 1.2rem 1rem; }
+.form-ok { color: #b7ffa8; }
+
+.toolbar { display: grid; gap: .7rem; margin-bottom: 1rem; }
+.toolbar-search { position: relative; }
+.toolbar-search .ic { position: absolute; left: .9rem; top: 50%; transform: translateY(-50%); color: var(--green); pointer-events: none; }
+.toolbar-search input { padding-left: 2.6rem; }
+.result-count { color: var(--muted); font-size: .9rem; margin: .4rem 0 1rem; }
+.brand-group { margin-bottom: 2rem; }
+.brand-group > h2 { display: flex; align-items: baseline; gap: .8rem; font: 800 1.3rem/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .05em; margin-bottom: .9rem; color: var(--text); }
+.brand-group > h2 small { font: 500 .85rem var(--font); color: var(--muted); letter-spacing: 0; text-transform: none; }
+.cat-title { margin: 1.1rem 0 .6rem; font: 700 .78rem/1 var(--font-display); letter-spacing: .22em; text-transform: uppercase; color: var(--green); }
+.empty-state { text-align: center; padding: 3rem 1rem; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); }
+.empty-state h3 { color: var(--text); margin-bottom: .4rem; }
+
+/* ---------- Phone details / results ---------- */
+.crumbs { display: flex; flex-wrap: wrap; gap: .4rem; padding-top: 1.4rem; font-size: .88rem; color: var(--muted); }
+.crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--green); }
+.phone-title { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: .8rem 0 1.2rem; }
+.phone-title h1 { font: 900 clamp(1.5rem, 6vw, 2.4rem)/1.15 var(--font-display); }
+.results-grid { display: grid; grid-template-columns: 1fr; gap: .9rem; }
+.result-card { position: relative; padding: 1.1rem; background: linear-gradient(160deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.result-card::after { content: ""; position: absolute; right: -30px; top: -30px; width: 100px; height: 100px; border-radius: 50%; background: radial-gradient(circle, rgba(57, 255, 20, .16), transparent 70%); pointer-events: none; }
+.rc-top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-bottom: .6rem; }
+.rc-label { font: 700 .78rem/1 var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
+.rc-value { font: 900 2.6rem/1 var(--font-display); color: var(--green); text-shadow: 0 0 22px rgba(57, 255, 20, .55); margin-bottom: .8rem; }
+.rc-value small { font-size: .9rem; color: var(--dim); font-weight: 600; text-shadow: none; }
+.meter { height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .07); overflow: hidden; }
+.meter > i { display: block; height: 100%; width: var(--v, 0%); border-radius: 99px; background: linear-gradient(90deg, var(--blue), var(--green)); box-shadow: 0 0 14px rgba(57, 255, 20, .55); animation: grow .9s cubic-bezier(.2, .8, .2, 1) both; transform-origin: left; }
+.info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 1.2rem 0; }
+.info { padding: .95rem 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+.info span { display: block; font: 700 .68rem/1 var(--font-display); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: .5rem; }
+.info b { font-weight: 700; word-break: break-word; }
+.info.wide { grid-column: 1 / -1; }
+.action-row { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.2rem 0 2rem; }
+
+/* ---------- Maker ---------- */
+.maker { display: grid; gap: 1.2rem; margin-bottom: 3rem; }
+.slider-row { display: grid; grid-template-columns: 1fr 76px; gap: .3rem .8rem; align-items: center; margin-bottom: 1rem; }
+.slider-row label { grid-column: 1 / -1; font: 700 .78rem/1 var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
+.slider-row input[type="number"] { width: 100%; min-height: 42px; text-align: center; font-weight: 700; color: var(--green); background: #070c12; border: 1px solid var(--line); border-radius: 10px; outline: 0; }
+.slider-row input[type="number"]:focus { border-color: var(--green); }
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 30px; background: transparent; margin: 0; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 99px; background: linear-gradient(90deg, var(--green) var(--p, 50%), rgba(255, 255, 255, .1) var(--p, 50%)); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -9px; border-radius: 50%; background: #050a0e; border: 2px solid var(--green); box-shadow: 0 0 14px rgba(57, 255, 20, .75); }
+input[type="range"]::-moz-range-track { height: 6px; border-radius: 99px; background: rgba(255, 255, 255, .1); }
+input[type="range"]::-moz-range-progress { height: 6px; border-radius: 99px; background: var(--green); }
+input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #050a0e; border: 2px solid var(--green); box-shadow: 0 0 14px rgba(57, 255, 20, .75); }
+.preview { display: grid; gap: 1rem; align-content: start; }
+.radar { width: 100%; max-width: 360px; margin: 0 auto; display: block; overflow: visible; }
+.radar .ring { fill: none; stroke: rgba(140, 190, 255, .14); }
+.radar .axis { stroke: rgba(140, 190, 255, .14); }
+.radar .shape { fill: rgba(57, 255, 20, .18); stroke: var(--green); stroke-width: 2; stroke-linejoin: round; filter: drop-shadow(0 0 8px rgba(57, 255, 20, .7)); transition: all .25s; }
+.radar .dot { fill: var(--green); }
+.radar text { fill: var(--muted); font: 600 11px var(--font); }
+.radar text.val { fill: var(--blue); font-weight: 800; }
+.phone-mock { position: relative; width: 100%; max-width: 360px; aspect-ratio: 16 / 8; margin: 0 auto; border-radius: 22px; border: 2px solid rgba(140, 190, 255, .25); background: linear-gradient(135deg, #07111b, #0c1a12); overflow: hidden; box-shadow: inset 0 0 40px rgba(20, 200, 255, .08); }
+.phone-mock::before { content: "PREVIEW"; position: absolute; left: 14px; top: 10px; font: 700 .6rem var(--font-display); letter-spacing: .25em; color: var(--dim); }
+.fire-btn { position: absolute; right: 12%; top: 50%; display: grid; place-items: center; border-radius: 50%; font: 900 .6rem var(--font-display); letter-spacing: .1em; color: #ffd9d9; background: radial-gradient(circle at 35% 30%, #ff7a5c, #c01d2c 70%); border: 2px solid rgba(255, 255, 255, .55); box-shadow: 0 0 24px rgba(255, 80, 60, .65); transform: translateY(-50%); transition: width .15s, height .15s; }
+.summary { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem .9rem; margin: 0; padding: 0; list-style: none; font-size: .95rem; }
+.summary li { display: flex; justify-content: space-between; gap: .6rem; padding: .45rem 0; border-bottom: 1px solid var(--line); }
+.summary li b { color: var(--green); }
+.maker-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .6rem; }
+
+/* ---------- Prose (legal / about) ---------- */
+.prose { max-width: 820px; }
+.prose h2 { font: 800 1.15rem/1.3 var(--font-display); letter-spacing: .04em; margin: 1.8rem 0 .6rem; color: var(--green); }
+.prose h2:first-child { margin-top: 0; }
+.prose p, .prose li { color: #c3d0de; }
+.prose ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+.prose li { margin-bottom: .4rem; }
+.page-wrap { padding-bottom: 3.5rem; }
+.contact-grid { display: grid; gap: 1.2rem; }
+
+/* ---------- Admin ---------- */
+.admin { padding: 2rem 0 4rem; }
+.admin-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.2rem; }
+.admin-head h1 { font: 900 1.7rem/1.15 var(--font-display); text-transform: uppercase; }
+.tabs { display: flex; gap: .5rem; overflow-x: auto; padding-bottom: .5rem; margin-bottom: 1rem; -webkit-overflow-scrolling: touch; }
+.tab { flex: none; min-height: 42px; padding: .4rem 1.1rem; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); color: var(--muted); font-weight: 700; }
+.tab[aria-selected="true"] { color: #031003; background: var(--green); border-color: var(--green); box-shadow: 0 0 18px rgba(57, 255, 20, .4); }
+.admin-list { display: grid; gap: .6rem; }
+.admin-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; padding: .85rem 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.ar-main { flex: 1 1 220px; min-width: 0; }
+.ar-main strong { display: block; overflow-wrap: anywhere; }
+.ar-main span { color: var(--muted); font-size: .88rem; }
+.ar-tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+.ar-actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+.admin-toolbar { display: grid; gap: .6rem; margin-bottom: 1rem; }
+.admin-toolbar .btns { display: flex; flex-wrap: wrap; gap: .6rem; }
+.login-card { max-width: 440px; margin: 2rem auto 4rem; }
+.setup-steps { padding-left: 1.2rem; }
+.setup-steps li { margin-bottom: .6rem; color: #c3d0de; }
+code, .code { font: 500 .85em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: rgba(20, 200, 255, .09); border: 1px solid rgba(20, 200, 255, .2); border-radius: 6px; padding: .1em .4em; color: #9fe6ff; overflow-wrap: anywhere; }
+.num-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .8rem; }
+
+dialog.modal { width: min(560px, calc(100% - 1.5rem)); max-height: calc(100dvh - 2rem); padding: 0; color: var(--text); background: #0a1017; border: 1px solid var(--line-g); border-radius: 18px; box-shadow: 0 30px 80px rgba(0, 0, 0, .75), var(--glow-g); }
+dialog.modal::backdrop { background: rgba(0, 0, 0, .72); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.modal-form { display: flex; flex-direction: column; max-height: calc(100dvh - 2rem); }
+.modal-form > header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.2rem; border-bottom: 1px solid var(--line); }
+.modal-form > header h2 { font: 800 1.05rem/1.2 var(--font-display); letter-spacing: .05em; text-transform: uppercase; }
+.modal-body { padding: 1.2rem; overflow-y: auto; }
+.modal-form > footer { display: flex; justify-content: flex-end; gap: .6rem; padding: 1rem 1.2rem calc(1rem + var(--safe-b)); border-top: 1px solid var(--line); }
+
+/* ---------- Footer / toast ---------- */
+.site-footer { margin-top: 2rem; padding: 2.4rem 0 calc(2rem + var(--safe-b)); background: rgba(4, 6, 10, .85); border-top: 1px solid var(--line); }
+.footer-grid { display: grid; gap: 1.6rem; }
+.footer-grid h2 { font: 700 .75rem/1 var(--font-display); letter-spacing: .22em; text-transform: uppercase; color: var(--green); margin-bottom: .8rem; }
+.footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.footer-grid a { color: var(--muted); }
+.footer-grid a:hover { color: var(--green); }
+.footer-note { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--dim); font-size: .82rem; }
+.toast-wrap { position: fixed; z-index: 300; left: 50%; bottom: calc(1.2rem + var(--safe-b)); transform: translateX(-50%); display: grid; gap: .5rem; width: min(92vw, 420px); pointer-events: none; }
+.toast { padding: .8rem 1rem; border-radius: 12px; background: #0a1017; border: 1px solid var(--line-g); box-shadow: var(--glow-g); color: var(--text); font-weight: 600; animation: toastIn .25s ease; }
+.toast.err { border-color: rgba(255, 85, 119, .6); box-shadow: 0 0 24px rgba(255, 85, 119, .25); }
+.skeleton { height: 120px; border-radius: var(--radius); background: linear-gradient(90deg, var(--panel) 25%, var(--panel-2) 50%, var(--panel) 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; margin: 1rem 0; }
+
+/* ---------- Motion ---------- */
+.fade-up { animation: fadeUp .55s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes fadeDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@keyframes toastIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes spin { to { transform: translateX(-50%) rotate(360deg); } }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@keyframes pulseGlow { 50% { filter: drop-shadow(0 0 28px rgba(20, 200, 255, .7)); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Breakpoints ---------- */
+@media (min-width: 560px) {
+  .brand-grid { grid-template-columns: repeat(3, 1fr); }
+  .phone-grid { grid-template-columns: repeat(2, 1fr); }
+  .results-grid { grid-template-columns: repeat(2, 1fr); }
+  .info-grid { grid-template-columns: repeat(4, 1fr); }
+  .info.wide { grid-column: auto; }
+  .toolbar { grid-template-columns: 1fr 200px; }
+  .admin-toolbar { grid-template-columns: 1fr 200px; }
+  .admin-toolbar .btns { grid-column: 1 / -1; }
+}
+@media (min-width: 820px) {
+  .nav-toggle { display: none; }
+  .nav { position: static; display: flex; flex-direction: row; gap: .2rem; padding: 0; background: none; border: 0; }
+  .nav a { padding: .55rem 1rem; }
+  .hero { padding: 5rem 0 3.4rem; }
+  .brand-grid { grid-template-columns: repeat(4, 1fr); }
+  .phone-grid { grid-template-columns: repeat(3, 1fr); }
+  .results-grid { grid-template-columns: repeat(3, 1fr); }
+  .timeline { grid-template-columns: 1fr 1fr; }
+  .maker { grid-template-columns: 1.05fr .95fr; align-items: start; }
+  .preview { position: sticky; top: 84px; }
+  .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1.2fr .8fr; }
+}
+@media (min-width: 1100px) {
+  .brand-grid { grid-template-columns: repeat(7, 1fr); }
+  .brand-card { flex-direction: column; text-align: center; padding: 1.1rem .6rem; }
+  .phone-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ---- social links (footer) ---- */
+.social-title { margin: 1.1rem 0 .5rem; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: #8fa3b8; }
+.social-links { display: flex; flex-wrap: wrap; gap: .6rem; }
+.social-link { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .5rem .95rem; border-radius: 999px; border: 1px solid rgba(57,255,20,.35); background: rgba(57,255,20,.06); color: #e8f1ff; text-decoration: none; font-weight: 600; transition: transform .15s, border-color .15s, background .15s; }
+.social-link svg { width: 20px; height: 20px; color: #39ff14; flex: none; }
+.social-link:hover, .social-link:focus-visible { border-color: #39ff14; background: rgba(57,255,20,.14); transform: translateY(-1px); }
+.social-link:focus-visible { outline: 2px solid #14c8ff; outline-offset: 2px; }
+
+/* ---- donate ---- */
+.header-donate { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: .4rem .9rem; margin-left: auto; border-radius: 999px; border: 1px solid rgba(255, 90, 140, .55); background: rgba(255, 90, 140, .1); color: #ff9db9; font-weight: 700; letter-spacing: .04em; cursor: pointer; }
+.header-donate svg, .footer-donate svg { width: 18px; height: 18px; flex: none; }
+.header-donate:hover, .header-donate:focus-visible { background: rgba(255, 90, 140, .2); color: #fff; }
+.header-donate:focus-visible, .chip-btn:focus-visible { outline: 2px solid #14c8ff; outline-offset: 2px; }
+.nav-toggle { order: 3; }
+@media (min-width: 820px) { .nav-toggle { order: 0; } .header-donate { margin-left: 0; } }
+.donate-body { text-align: left; }
+.amount-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip-btn { min-height: 44px; min-width: 64px; padding: .4rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-weight: 700; cursor: pointer; }
+.chip-btn[aria-pressed="true"] { border-color: #39ff14; background: rgba(57, 255, 20, .14); color: #39ff14; }
+.donate-pay { width: 100%; margin-top: 1rem; }
+.donate-hint { font-size: .82rem; margin: .6rem 0 0; }
+.upi-box { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed var(--line-g, rgba(57,255,20,.35)); border-radius: 12px; }
+.upi-box > div { display: flex; flex-direction: column; gap: .2rem; min-width: 0; }
+.upi-box code { font-size: 1rem; color: #39ff14; overflow-wrap: anywhere; }
+.qr-wrap { margin-top: 1rem; text-align: center; }
+.qr-wrap img { background: #fff; padding: 6px; border-radius: 12px; max-width: 100%; height: auto; }
+.donate-pay svg { width: 20px; height: 20px; flex: none; }
+.upi-box code { white-space: nowrap; overflow-wrap: normal; padding: .15rem .5rem; font-size: .95rem; }
+.upi-box .btn { flex: none; min-height: 44px; padding-inline: 1rem; }
+
+/* ---- owner-uploaded logo ---- */
+.logo-img { object-fit: contain; border-radius: 6px; filter: none; }
+
+/* ---- very small phones (320px): grids must never push the page wider ---- */
+.brand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.brand-card { min-width: 0; padding: .8rem; gap: .6rem; }
+.brand-card > span:not(.mono) { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 359px) { .brand-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 560px) { .brand-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 820px) { .brand-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .brand-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+</style>
+</head>
+<body data-page="spa">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<div id="demo-bar"></div>
+<main id="main" tabindex="-1">
+  <div id="app">
+    <div class="container" style="padding:4rem 0">
+      <h1 class="hero-title" style="font-size:clamp(1.6rem,6vw,2.6rem)">Find your perfect sensitivity</h1>
+      <p class="muted">SNSI MAKER lists Free Fire sensitivity settings by phone model. Loading…</p>
+      <noscript><p class="notice notice-err">JavaScript is required to use SNSI MAKER. Please enable it in your browser.</p></noscript>
+    </div>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script>/* ===== config.js ===== */
+/* ==========================================================================
+   SNSI MAKER — public site configuration.
+
+   IMPORTANT SECURITY NOTE
+   - Nothing secret belongs in this file. Never put an admin email, password
+     or a Supabase "service_role" key here.
+   - The Supabase URL and the *anon* (public) key are designed to be visible in
+     the browser. Your data is protected by the Row Level Security policies in
+     supabase/schema.sql, not by hiding the key.
+   - Leave both values empty to run the site in DEMO mode (no database).
+   ========================================================================== */
+/* >>> EDIT THESE VALUES (Supabase, site address, donation UPI). Nothing secret goes here. <<< */
+window.SNSI = window.SNSI || {};
+window.SNSI.config = {
+  SUPABASE_URL: "",       // e.g. "https://abcdxyz.supabase.co"
+  SUPABASE_ANON_KEY: "",  // the project's public anon key
+  SITE_URL: "",           // e.g. "https://snsimaker.pages.dev"  (used for SEO tags)
+  CONTACT_EMAIL: "",      // optional: public contact address, used if no database is set up
+  // Donations (public UPI ID only - never put bank/card numbers here). Leave DONATE_UPI empty to hide the Donate buttons.
+  DONATE_UPI: "8764688636@fam",
+  DONATE_NAME: "SNSI MAKER",
+  DONATE_QR: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MSA0MSIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48cmVjdCB3aWR0aD0iNDEiIGhlaWdodD0iNDEiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNCA0aDF2MWgtMXpNNSA0aDF2MWgtMXpNNiA0aDF2MWgtMXpNNyA0aDF2MWgtMXpNOCA0aDF2MWgtMXpNOSA0aDF2MWgtMXpNMTAgNGgxdjFoLTF6TTEyIDRoMXYxaC0xek0xNSA0aDF2MWgtMXpNMTYgNGgxdjFoLTF6TTE4IDRoMXYxaC0xek0xOSA0aDF2MWgtMXpNMjAgNGgxdjFoLTF6TTIxIDRoMXYxaC0xek0yNCA0aDF2MWgtMXpNMjYgNGgxdjFoLTF6TTI3IDRoMXYxaC0xek0yOCA0aDF2MWgtMXpNMzAgNGgxdjFoLTF6TTMxIDRoMXYxaC0xek0zMiA0aDF2MWgtMXpNMzMgNGgxdjFoLTF6TTM0IDRoMXYxaC0xek0zNSA0aDF2MWgtMXpNMzYgNGgxdjFoLTF6TTQgNWgxdjFoLTF6TTEwIDVoMXYxaC0xek0xNCA1aDF2MWgtMXpNMTYgNWgxdjFoLTF6TTIxIDVoMXYxaC0xek0yMyA1aDF2MWgtMXpNMjQgNWgxdjFoLTF6TTI1IDVoMXYxaC0xek0zMCA1aDF2MWgtMXpNMzYgNWgxdjFoLTF6TTQgNmgxdjFoLTF6TTYgNmgxdjFoLTF6TTcgNmgxdjFoLTF6TTggNmgxdjFoLTF6TTEwIDZoMXYxaC0xek0xMyA2aDF2MWgtMXpNMTQgNmgxdjFoLTF6TTE3IDZoMXYxaC0xek0xOSA2aDF2MWgtMXpNMjAgNmgxdjFoLTF6TTIzIDZoMXYxaC0xek0yNCA2aDF2MWgtMXpNMjUgNmgxdjFoLTF6TTI3IDZoMXYxaC0xek0yOCA2aDF2MWgtMXpNMzAgNmgxdjFoLTF6TTMyIDZoMXYxaC0xek0zMyA2aDF2MWgtMXpNMzQgNmgxdjFoLTF6TTM2IDZoMXYxaC0xek00IDdoMXYxaC0xek02IDdoMXYxaC0xek03IDdoMXYxaC0xek04IDdoMXYxaC0xek0xMCA3aDF2MWgtMXpNMTIgN2gxdjFoLTF6TTEzIDdoMXYxaC0xek0xNCA3aDF2MWgtMXpNMTUgN2gxdjFoLTF6TTE2IDdoMXYxaC0xek0xOCA3aDF2MWgtMXpNMTkgN2gxdjFoLTF6TTIxIDdoMXYxaC0xek0yMiA3aDF2MWgtMXpNMjQgN2gxdjFoLTF6TTMwIDdoMXYxaC0xek0zMiA3aDF2MWgtMXpNMzMgN2gxdjFoLTF6TTM0IDdoMXYxaC0xek0zNiA3aDF2MWgtMXpNNCA4aDF2MWgtMXpNNiA4aDF2MWgtMXpNNyA4aDF2MWgtMXpNOCA4aDF2MWgtMXpNMTAgOGgxdjFoLTF6TTEyIDhoMXYxaC0xek0xMyA4aDF2MWgtMXpNMTUgOGgxdjFoLTF6TTE2IDhoMXYxaC0xek0xOCA4aDF2MWgtMXpNMjIgOGgxdjFoLTF6TTIzIDhoMXYxaC0xek0yNCA4aDF2MWgtMXpNMjUgOGgxdjFoLTF6TTI2IDhoMXYxaC0xek0yNyA4aDF2MWgtMXpNMzAgOGgxdjFoLTF6TTMyIDhoMXYxaC0xek0zMyA4aDF2MWgtMXpNMzQgOGgxdjFoLTF6TTM2IDhoMXYxaC0xek00IDloMXYxaC0xek0xMCA5aDF2MWgtMXpNMTIgOWgxdjFoLTF6TTE2IDloMXYxaC0xek0yMCA5aDF2MWgtMXpNMjEgOWgxdjFoLTF6TTIyIDloMXYxaC0xek0yMyA5aDF2MWgtMXpNMjggOWgxdjFoLTF6TTMwIDloMXYxaC0xek0zNiA5aDF2MWgtMXpNNCAxMGgxdjFoLTF6TTUgMTBoMXYxaC0xek02IDEwaDF2MWgtMXpNNyAxMGgxdjFoLTF6TTggMTBoMXYxaC0xek05IDEwaDF2MWgtMXpNMTAgMTBoMXYxaC0xek0xMiAxMGgxdjFoLTF6TTE0IDEwaDF2MWgtMXpNMTYgMTBoMXYxaC0xek0xOCAxMGgxdjFoLTF6TTIwIDEwaDF2MWgtMXpNMjIgMTBoMXYxaC0xek0yNCAxMGgxdjFoLTF6TTI2IDEwaDF2MWgtMXpNMjggMTBoMXYxaC0xek0zMCAxMGgxdjFoLTF6TTMxIDEwaDF2MWgtMXpNMzIgMTBoMXYxaC0xek0zMyAxMGgxdjFoLTF6TTM0IDEwaDF2MWgtMXpNMzUgMTBoMXYxaC0xek0zNiAxMGgxdjFoLTF6TTEyIDExaDF2MWgtMXpNMTQgMTFoMXYxaC0xek0xNSAxMWgxdjFoLTF6TTE2IDExaDF2MWgtMXpNMTkgMTFoMXYxaC0xek0yMCAxMWgxdjFoLTF6TTIxIDExaDF2MWgtMXpNMjIgMTFoMXYxaC0xek0yNSAxMWgxdjFoLTF6TTI2IDExaDF2MWgtMXpNMjggMTFoMXYxaC0xek00IDEyaDF2MWgtMXpNOCAxMmgxdjFoLTF6TTEwIDEyaDF2MWgtMXpNMTEgMTJoMXYxaC0xek0xMiAxMmgxdjFoLTF6TTE0IDEyaDF2MWgtMXpNMTUgMTJoMXYxaC0xek0xOCAxMmgxdjFoLTF6TTIwIDEyaDF2MWgtMXpNMjEgMTJoMXYxaC0xek0yMiAxMmgxdjFoLTF6TTIzIDEyaDF2MWgtMXpNMjUgMTJoMXYxaC0xek0yOSAxMmgxdjFoLTF6TTMwIDEyaDF2MWgtMXpNMzEgMTJoMXYxaC0xek0zMiAxMmgxdjFoLTF6TTMzIDEyaDF2MWgtMXpNMzYgMTJoMXYxaC0xek01IDEzaDF2MWgtMXpNOCAxM2gxdjFoLTF6TTkgMTNoMXYxaC0xek0xMiAxM2gxdjFoLTF6TTE3IDEzaDF2MWgtMXpNMTkgMTNoMXYxaC0xek0yMCAxM2gxdjFoLTF6TTI0IDEzaDF2MWgtMXpNMjYgMTNoMXYxaC0xek0yNyAxM2gxdjFoLTF6TTI4IDEzaDF2MWgtMXpNMjkgMTNoMXYxaC0xek0zMSAxM2gxdjFoLTF6TTM0IDEzaDF2MWgtMXpNMzYgMTNoMXYxaC0xek02IDE0aDF2MWgtMXpNOSAxNGgxdjFoLTF6TTEwIDE0aDF2MWgtMXpNMTMgMTRoMXYxaC0xek0xNCAxNGgxdjFoLTF6TTE2IDE0aDF2MWgtMXpNMTkgMTRoMXYxaC0xek0yMCAxNGgxdjFoLTF6TTIxIDE0aDF2MWgtMXpNMjUgMTRoMXYxaC0xek0yNyAxNGgxdjFoLTF6TTI4IDE0aDF2MWgtMXpNMjkgMTRoMXYxaC0xek0zMCAxNGgxdjFoLTF6TTMxIDE0aDF2MWgtMXpNMzIgMTRoMXYxaC0xek0zMyAxNGgxdjFoLTF6TTM1IDE0aDF2MWgtMXpNNiAxNWgxdjFoLTF6TTcgMTVoMXYxaC0xek05IDE1aDF2MWgtMXpNMTEgMTVoMXYxaC0xek0xMiAxNWgxdjFoLTF6TTE4IDE1aDF2MWgtMXpNMjEgMTVoMXYxaC0xek0yMiAxNWgxdjFoLTF6TTI1IDE1aDF2MWgtMXpNMjcgMTVoMXYxaC0xek0yOSAxNWgxdjFoLTF6TTMxIDE1aDF2MWgtMXpNMzIgMTVoMXYxaC0xek0zNiAxNWgxdjFoLTF6TTQgMTZoMXYxaC0xek02IDE2aDF2MWgtMXpNNyAxNmgxdjFoLTF6TTEwIDE2aDF2MWgtMXpNMTMgMTZoMXYxaC0xek0xNCAxNmgxdjFoLTF6TTE3IDE2aDF2MWgtMXpNMTggMTZoMXYxaC0xek0yMiAxNmgxdjFoLTF6TTI0IDE2aDF2MWgtMXpNMjUgMTZoMXYxaC0xek0yOCAxNmgxdjFoLTF6TTMwIDE2aDF2MWgtMXpNNCAxN2gxdjFoLTF6TTYgMTdoMXYxaC0xek0xMyAxN2gxdjFoLTF6TTE1IDE3aDF2MWgtMXpNMTcgMTdoMXYxaC0xek0yMCAxN2gxdjFoLTF6TTIzIDE3aDF2MWgtMXpNMjYgMTdoMXYxaC0xek0yNyAxN2gxdjFoLTF6TTI4IDE3aDF2MWgtMXpNMjkgMTdoMXYxaC0xek0zMCAxN2gxdjFoLTF6TTMxIDE3aDF2MWgtMXpNMzQgMTdoMXYxaC0xek01IDE4aDF2MWgtMXpNNiAxOGgxdjFoLTF6TTcgMThoMXYxaC0xek0xMCAxOGgxdjFoLTF6TTEzIDE4aDF2MWgtMXpNMTUgMThoMXYxaC0xek0yMCAxOGgxdjFoLTF6TTIyIDE4aDF2MWgtMXpNMjMgMThoMXYxaC0xek0yNyAxOGgxdjFoLTF6TTMxIDE4aDF2MWgtMXpNMzIgMThoMXYxaC0xek0zNCAxOGgxdjFoLTF6TTM1IDE4aDF2MWgtMXpNNCAxOWgxdjFoLTF6TTUgMTloMXYxaC0xek03IDE5aDF2MWgtMXpNOSAxOWgxdjFoLTF6TTEzIDE5aDF2MWgtMXpNMTUgMTloMXYxaC0xek0xNiAxOWgxdjFoLTF6TTE3IDE5aDF2MWgtMXpNMjEgMTloMXYxaC0xek0yMyAxOWgxdjFoLTF6TTI0IDE5aDF2MWgtMXpNMjUgMTloMXYxaC0xek0yOSAxOWgxdjFoLTF6TTMxIDE5aDF2MWgtMXpNMzIgMTloMXYxaC0xek0zNSAxOWgxdjFoLTF6TTQgMjBoMXYxaC0xek04IDIwaDF2MWgtMXpNMTAgMjBoMXYxaC0xek0xMSAyMGgxdjFoLTF6TTEzIDIwaDF2MWgtMXpNMTQgMjBoMXYxaC0xek0xOCAyMGgxdjFoLTF6TTE5IDIwaDF2MWgtMXpNMjUgMjBoMXYxaC0xek0yOCAyMGgxdjFoLTF6TTMwIDIwaDF2MWgtMXpNMzEgMjBoMXYxaC0xek0zMiAyMGgxdjFoLTF6TTM0IDIwaDF2MWgtMXpNMzYgMjBoMXYxaC0xek03IDIxaDF2MWgtMXpNOCAyMWgxdjFoLTF6TTkgMjFoMXYxaC0xek0xMSAyMWgxdjFoLTF6TTE1IDIxaDF2MWgtMXpNMTYgMjFoMXYxaC0xek0xOSAyMWgxdjFoLTF6TTIxIDIxaDF2MWgtMXpNMjIgMjFoMXYxaC0xek0yNCAyMWgxdjFoLTF6TTI1IDIxaDF2MWgtMXpNMjYgMjFoMXYxaC0xek0yNyAyMWgxdjFoLTF6TTMxIDIxaDF2MWgtMXpNMzUgMjFoMXYxaC0xek0zNiAyMWgxdjFoLTF6TTkgMjJoMXYxaC0xek0xMCAyMmgxdjFoLTF6TTExIDIyaDF2MWgtMXpNMTMgMjJoMXYxaC0xek0xNSAyMmgxdjFoLTF6TTE2IDIyaDF2MWgtMXpNMTcgMjJoMXYxaC0xek0xOSAyMmgxdjFoLTF6TTIyIDIyaDF2MWgtMXpNMjUgMjJoMXYxaC0xek0yNyAyMmgxdjFoLTF6TTM1IDIyaDF2MWgtMXpNNiAyM2gxdjFoLTF6TTkgMjNoMXYxaC0xek0xMyAyM2gxdjFoLTF6TTE4IDIzaDF2MWgtMXpNMTkgMjNoMXYxaC0xek0yNSAyM2gxdjFoLTF6TTI3IDIzaDF2MWgtMXpNMjkgMjNoMXYxaC0xek0zMyAyM2gxdjFoLTF6TTM1IDIzaDF2MWgtMXpNMzYgMjNoMXYxaC0xek02IDI0aDF2MWgtMXpNNyAyNGgxdjFoLTF6TTggMjRoMXYxaC0xek0xMCAyNGgxdjFoLTF6TTExIDI0aDF2MWgtMXpNMTIgMjRoMXYxaC0xek0xNyAyNGgxdjFoLTF6TTE4IDI0aDF2MWgtMXpNMTkgMjRoMXYxaC0xek0yMCAyNGgxdjFoLTF6TTI0IDI0aDF2MWgtMXpNMjYgMjRoMXYxaC0xek0zMCAyNGgxdjFoLTF6TTMxIDI0aDF2MWgtMXpNMzIgMjRoMXYxaC0xek0zMyAyNGgxdjFoLTF6TTM1IDI0aDF2MWgtMXpNMzYgMjRoMXYxaC0xek00IDI1aDF2MWgtMXpNNiAyNWgxdjFoLTF6TTcgMjVoMXYxaC0xek04IDI1aDF2MWgtMXpNOSAyNWgxdjFoLTF6TTExIDI1aDF2MWgtMXpNMTIgMjVoMXYxaC0xek0xNCAyNWgxdjFoLTF6TTE1IDI1aDF2MWgtMXpNMTcgMjVoMXYxaC0xek0xOCAyNWgxdjFoLTF6TTIyIDI1aDF2MWgtMXpNMjMgMjVoMXYxaC0xek0yNCAyNWgxdjFoLTF6TTI5IDI1aDF2MWgtMXpNMzAgMjVoMXYxaC0xek02IDI2aDF2MWgtMXpNNyAyNmgxdjFoLTF6TTggMjZoMXYxaC0xek05IDI2aDF2MWgtMXpNMTAgMjZoMXYxaC0xek0xMSAyNmgxdjFoLTF6TTEzIDI2aDF2MWgtMXpNMTQgMjZoMXYxaC0xek0xOSAyNmgxdjFoLTF6TTIxIDI2aDF2MWgtMXpNMjcgMjZoMXYxaC0xek0yOCAyNmgxdjFoLTF6TTMwIDI2aDF2MWgtMXpNMzEgMjZoMXYxaC0xek0zNSAyNmgxdjFoLTF6TTkgMjdoMXYxaC0xek0xMSAyN2gxdjFoLTF6TTEzIDI3aDF2MWgtMXpNMTQgMjdoMXYxaC0xek0xNSAyN2gxdjFoLTF6TTE2IDI3aDF2MWgtMXpNMTkgMjdoMXYxaC0xek0yMCAyN2gxdjFoLTF6TTIxIDI3aDF2MWgtMXpNMjMgMjdoMXYxaC0xek0yNSAyN2gxdjFoLTF6TTI2IDI3aDF2MWgtMXpNMjcgMjdoMXYxaC0xek0yOCAyN2gxdjFoLTF6TTI5IDI3aDF2MWgtMXpNMzEgMjdoMXYxaC0xek0zMiAyN2gxdjFoLTF6TTMzIDI3aDF2MWgtMXpNMzYgMjdoMXYxaC0xek00IDI4aDF2MWgtMXpNNSAyOGgxdjFoLTF6TTYgMjhoMXYxaC0xek04IDI4aDF2MWgtMXpNOSAyOGgxdjFoLTF6TTEwIDI4aDF2MWgtMXpNMTMgMjhoMXYxaC0xek0xNCAyOGgxdjFoLTF6TTE1IDI4aDF2MWgtMXpNMjEgMjhoMXYxaC0xek0yMyAyOGgxdjFoLTF6TTI1IDI4aDF2MWgtMXpNMjggMjhoMXYxaC0xek0yOSAyOGgxdjFoLTF6TTMwIDI4aDF2MWgtMXpNMzEgMjhoMXYxaC0xek0zMiAyOGgxdjFoLTF6TTM1IDI4aDF2MWgtMXpNMzYgMjhoMXYxaC0xek0xMiAyOWgxdjFoLTF6TTEzIDI5aDF2MWgtMXpNMTQgMjloMXYxaC0xek0xNSAyOWgxdjFoLTF6TTE3IDI5aDF2MWgtMXpNMTggMjloMXYxaC0xek0xOSAyOWgxdjFoLTF6TTIwIDI5aDF2MWgtMXpNMjIgMjloMXYxaC0xek0yNCAyOWgxdjFoLTF6TTI1IDI5aDF2MWgtMXpNMjYgMjloMXYxaC0xek0yNyAyOWgxdjFoLTF6TTI4IDI5aDF2MWgtMXpNMzIgMjloMXYxaC0xek0zNiAyOWgxdjFoLTF6TTQgMzBoMXYxaC0xek01IDMwaDF2MWgtMXpNNiAzMGgxdjFoLTF6TTcgMzBoMXYxaC0xek04IDMwaDF2MWgtMXpNOSAzMGgxdjFoLTF6TTEwIDMwaDF2MWgtMXpNMTIgMzBoMXYxaC0xek0xNSAzMGgxdjFoLTF6TTE2IDMwaDF2MWgtMXpNMTkgMzBoMXYxaC0xek0yMSAzMGgxdjFoLTF6TTI1IDMwaDF2MWgtMXpNMjYgMzBoMXYxaC0xek0yOCAzMGgxdjFoLTF6TTMwIDMwaDF2MWgtMXpNMzIgMzBoMXYxaC0xek0zMyAzMGgxdjFoLTF6TTM0IDMwaDF2MWgtMXpNMzUgMzBoMXYxaC0xek00IDMxaDF2MWgtMXpNMTAgMzFoMXYxaC0xek0xNSAzMWgxdjFoLTF6TTE2IDMxaDF2MWgtMXpNMTggMzFoMXYxaC0xek0xOSAzMWgxdjFoLTF6TTIwIDMxaDF2MWgtMXpNMjEgMzFoMXYxaC0xek0yMiAzMWgxdjFoLTF6TTIzIDMxaDF2MWgtMXpNMjQgMzFoMXYxaC0xek0yNSAzMWgxdjFoLTF6TTI4IDMxaDF2MWgtMXpNMzIgMzFoMXYxaC0xek0zMyAzMWgxdjFoLTF6TTM1IDMxaDF2MWgtMXpNNCAzMmgxdjFoLTF6TTYgMzJoMXYxaC0xek03IDMyaDF2MWgtMXpNOCAzMmgxdjFoLTF6TTEwIDMyaDF2MWgtMXpNMTIgMzJoMXYxaC0xek0xMyAzMmgxdjFoLTF6TTE1IDMyaDF2MWgtMXpNMTYgMzJoMXYxaC0xek0xNyAzMmgxdjFoLTF6TTE4IDMyaDF2MWgtMXpNMjIgMzJoMXYxaC0xek0yMyAzMmgxdjFoLTF6TTI2IDMyaDF2MWgtMXpNMjggMzJoMXYxaC0xek0yOSAzMmgxdjFoLTF6TTMwIDMyaDF2MWgtMXpNMzEgMzJoMXYxaC0xek0zMiAzMmgxdjFoLTF6TTQgMzNoMXYxaC0xek02IDMzaDF2MWgtMXpNNyAzM2gxdjFoLTF6TTggMzNoMXYxaC0xek0xMCAzM2gxdjFoLTF6TTEzIDMzaDF2MWgtMXpNMTUgMzNoMXYxaC0xek0xNyAzM2gxdjFoLTF6TTE4IDMzaDF2MWgtMXpNMjAgMzNoMXYxaC0xek0yMyAzM2gxdjFoLTF6TTI3IDMzaDF2MWgtMXpNMjkgMzNoMXYxaC0xek0zMCAzM2gxdjFoLTF6TTMyIDMzaDF2MWgtMXpNMzMgMzNoMXYxaC0xek0zNCAzM2gxdjFoLTF6TTQgMzRoMXYxaC0xek02IDM0aDF2MWgtMXpNNyAzNGgxdjFoLTF6TTggMzRoMXYxaC0xek0xMCAzNGgxdjFoLTF6TTEzIDM0aDF2MWgtMXpNMTUgMzRoMXYxaC0xek0xNyAzNGgxdjFoLTF6TTE4IDM0aDF2MWgtMXpNMjAgMzRoMXYxaC0xek0yMiAzNGgxdjFoLTF6TTI1IDM0aDF2MWgtMXpNMjggMzRoMXYxaC0xek0yOSAzNGgxdjFoLTF6TTMwIDM0aDF2MWgtMXpNMzEgMzRoMXYxaC0xek0zMiAzNGgxdjFoLTF6TTQgMzVoMXYxaC0xek0xMCAzNWgxdjFoLTF6TTEzIDM1aDF2MWgtMXpNMTQgMzVoMXYxaC0xek0yMSAzNWgxdjFoLTF6TTIzIDM1aDF2MWgtMXpNMjQgMzVoMXYxaC0xek0yNSAzNWgxdjFoLTF6TTI2IDM1aDF2MWgtMXpNMjcgMzVoMXYxaC0xek0zMCAzNWgxdjFoLTF6TTMzIDM1aDF2MWgtMXpNNCAzNmgxdjFoLTF6TTUgMzZoMXYxaC0xek02IDM2aDF2MWgtMXpNNyAzNmgxdjFoLTF6TTggMzZoMXYxaC0xek05IDM2aDF2MWgtMXpNMTAgMzZoMXYxaC0xek0xMiAzNmgxdjFoLTF6TTE0IDM2aDF2MWgtMXpNMTkgMzZoMXYxaC0xek0yMSAzNmgxdjFoLTF6TTI1IDM2aDF2MWgtMXpNMjcgMzZoMXYxaC0xek0yOCAzNmgxdjFoLTF6TTMxIDM2aDF2MWgtMXpNMzIgMzZoMXYxaC0xek0zMyAzNmgxdjFoLTF6TTM2IDM2aDF2MWgtMXoiIGZpbGw9IiMwMDAiLz48L3N2Zz4="  // QR image for exactly the UPI ID above; leave "" if you change the ID and have no new QR
+};
+
+/* ===== util.js ===== */
+/* SNSI MAKER — small shared helpers (no dependencies). */
+(function () {
+  'use strict';
+  const S = (window.SNSI = window.SNSI || {});
+  const U = (S.util = {});
+
+  U.esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  U.$ = (sel, root) => (root || document).querySelector(sel);
+  U.$$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  /* Auto-detect images the owner uploaded next to index.html (no folder, no path editing):
+     logo.*  hero.*  favicon.*  qr.*   (png, jpg, jpeg, webp or svg). Missing files are remembered for 10 minutes. */
+  const AEXT = ['png', 'jpg', 'jpeg', 'webp', 'svg'], assetCache = {};
+  U.findAsset = (name) => assetCache[name] || (assetCache[name] = new Promise((resolve) => {
+    const key = 'snsi.asset.' + name;
+    const save = (u) => { try { sessionStorage.setItem(key, JSON.stringify({ u, t: Date.now() })); } catch (e) { /* ignore */ } };
+    try { const c = JSON.parse(sessionStorage.getItem(key) || 'null'); if (c && Date.now() - c.t < 600000) return resolve(c.u || ''); } catch (e) { /* ignore */ }
+    let i = 0;
+    const next = () => {
+      if (i >= AEXT.length) { save(''); return resolve(''); }
+      const url = name + '.' + AEXT[i++], img = new Image();
+      img.onload = () => { save(url); resolve(url); };
+      img.onerror = next;
+      img.src = url;
+    };
+    next();
+  }));
+  U.clamp = (n, a, b) => Math.min(b, Math.max(a, n));
+  U.debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+
+  /* lower-case, strip accents/punctuation -> "galaxy s24 ultra" */
+  U.norm = (s) => String(s == null ? '' : s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  U.compact = (s) => U.norm(s).replace(/ /g, '');
+  U.slug = (s) => U.norm(s).replace(/ /g, '-');
+
+  U.fmtDate = (iso) => {
+    if (!iso) return '—';
+    const d = new Date(iso.length === 10 ? iso + 'T00:00:00' : iso);
+    if (isNaN(d)) return String(iso);
+    return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+  };
+
+  const ICONS = {
+    search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+    copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/>',
+    check: '<path d="m5 12 5 5 9-10"/>',
+    arrow: '<path d="M5 12h14m-6-6 6 6-6 6"/>',
+    menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    close: '<path d="m6 6 12 12M18 6 6 18"/>',
+    edit: '<path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4Z"/>',
+    trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
+    link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+    reset: '<path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5"/>'
+  };
+  U.icon = (n, cls) => `<svg class="ic ${cls || ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICONS[n] || ''}</svg>`;
+
+  /* Clipboard: modern API first, execCommand fallback (works on http / older WebViews). */
+  U.copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall through */ }
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  };
+
+  let toastWrap;
+  U.toast = (msg, type) => {
+    if (!toastWrap) {
+      toastWrap = document.createElement('div');
+      toastWrap.className = 'toast-wrap';
+      toastWrap.setAttribute('role', 'status');
+      toastWrap.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toastWrap);
+    }
+    const t = document.createElement('div');
+    t.className = 'toast' + (type === 'err' ? ' err' : '');
+    t.textContent = msg;
+    toastWrap.appendChild(t);
+    setTimeout(() => { t.style.opacity = '0'; t.style.transition = 'opacity .3s'; setTimeout(() => t.remove(), 300); }, type === 'err' ? 4200 : 2200);
+  };
+
+  /* Copy text and give visible feedback on the button that triggered it. */
+  U.copyWithFeedback = async (btn, text, okMsg) => {
+    const ok = await U.copy(text);
+    if (!ok) { U.toast('Copy failed — please copy manually.', 'err'); return false; }
+    U.toast(okMsg || 'Copied to clipboard');
+    if (btn) {
+      const old = btn.innerHTML;
+      btn.classList.add('copied');
+      btn.innerHTML = U.icon('check') + '<span>Copied</span>';
+      setTimeout(() => { btn.classList.remove('copied'); btn.innerHTML = old; }, 1600);
+    }
+    return true;
+  };
+
+  U.parseHash = () => {
+    const raw = (location.hash || '').replace(/^#/, '') || '/';
+    const i = raw.indexOf('?');
+    const path = i >= 0 ? raw.slice(0, i) : raw;
+    const query = new URLSearchParams(i >= 0 ? raw.slice(i + 1) : '');
+    return { path: path || '/', query };
+  };
+
+  U.setMeta = (title, desc) => {
+    const base = 'SNSI MAKER';
+    document.title = title ? `${title} | ${base}` : `${base} — Free Fire Sensitivity Settings for Every Phone`;
+    if (desc) {
+      const m = document.querySelector('meta[name="description"]');
+      if (m) m.setAttribute('content', desc);
+      const og = document.querySelector('meta[property="og:description"]');
+      if (og) og.setAttribute('content', desc);
+    }
+    const ot = document.querySelector('meta[property="og:title"]');
+    if (ot) ot.setAttribute('content', document.title);
+  };
+})();
+
+/* ===== data-demo.js ===== */
+/* ==========================================================================
+   DEMO DATA ONLY  —  NOT VERIFIED, NOT TESTED.
+
+   This file is kept separate from the verified-settings pipeline on purpose.
+   - Phone / brand names below are a sample catalogue so the site is usable out
+     of the box. Categories are a rough tier guess and can be edited in Admin.
+   - Sensitivity numbers are NOT stored anywhere. They are generated on the fly
+     by demoConfig() from the phone id, purely as placeholders, and every place
+     they are shown carries a "DEMO" label.
+   - Verified settings only ever come from the database (table
+     sensitivity_configs with status = 'verified'), added by an administrator.
+   ========================================================================== */
+(function () {
+  'use strict';
+  const S = (window.SNSI = window.SNSI || {});
+  const slug = S.util.slug;
+  const DEMO_DATE = '2026-12-06';
+
+  const brands = [
+    ['samsung', 'Samsung'], ['vivo', 'Vivo'], ['oppo', 'OPPO'], ['realme', 'Realme'], ['redmi', 'Redmi'],
+    ['xiaomi', 'Xiaomi'], ['poco', 'POCO'], ['iqoo', 'iQOO'], ['oneplus', 'OnePlus'], ['motorola', 'Motorola'],
+    ['tecno', 'TECNO'], ['infinix', 'Infinix'], ['nothing', 'Nothing'], ['apple', 'Apple']
+  ].map(([id, name], i) => ({ id, name, sort: i + 1, active: true, demo: true }));
+
+  // [brandId, full name, category, featured?]
+  const P = [
+    // ═══════════════════════════════════════════════════════════════
+    // SAMSUNG  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // Galaxy S-series Flagship
+    ['samsung', 'Samsung Galaxy S25 Ultra', 'flagship', 1],
+    ['samsung', 'Samsung Galaxy S25+', 'flagship'],
+    ['samsung', 'Samsung Galaxy S25', 'flagship'],
+    ['samsung', 'Samsung Galaxy S24 Ultra', 'flagship', 1],
+    ['samsung', 'Samsung Galaxy S24+', 'flagship'],
+    ['samsung', 'Samsung Galaxy S24', 'flagship'],
+    ['samsung', 'Samsung Galaxy S23 Ultra', 'flagship'],
+    ['samsung', 'Samsung Galaxy S23+', 'flagship'],
+    ['samsung', 'Samsung Galaxy S23', 'flagship'],
+    ['samsung', 'Samsung Galaxy S22 Ultra', 'flagship'],
+    ['samsung', 'Samsung Galaxy S22+', 'flagship'],
+    ['samsung', 'Samsung Galaxy S22', 'flagship'],
+    ['samsung', 'Samsung Galaxy S21 Ultra 5G', 'flagship'],
+    ['samsung', 'Samsung Galaxy S21+ 5G', 'flagship'],
+    ['samsung', 'Samsung Galaxy S21 5G', 'flagship'],
+    ['samsung', 'Samsung Galaxy S21 FE 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy S20 Ultra', 'flagship'],
+    ['samsung', 'Samsung Galaxy S20+', 'flagship'],
+    ['samsung', 'Samsung Galaxy S20', 'flagship'],
+    ['samsung', 'Samsung Galaxy S20 FE 5G', 'mid-range'],
+    // Galaxy S FE / special
+    ['samsung', 'Samsung Galaxy S23 FE', 'mid-range'],
+    ['samsung', 'Samsung Galaxy S22 FE', 'mid-range'],
+    // Galaxy Z-series
+    ['samsung', 'Samsung Galaxy Z Fold 6', 'flagship'],
+    ['samsung', 'Samsung Galaxy Z Fold 5', 'flagship'],
+    ['samsung', 'Samsung Galaxy Z Fold 4', 'flagship'],
+    ['samsung', 'Samsung Galaxy Z Fold 3 5G', 'flagship'],
+    ['samsung', 'Samsung Galaxy Z Flip 6', 'flagship'],
+    ['samsung', 'Samsung Galaxy Z Flip 5', 'flagship'],
+    ['samsung', 'Samsung Galaxy Z Flip 4', 'flagship'],
+    ['samsung', 'Samsung Galaxy Z Flip 3 5G', 'flagship'],
+    // Galaxy A-series mid-range (2020–2026)
+    ['samsung', 'Samsung Galaxy A56 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A55 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A54 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A53 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A52 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A52', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A51 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A51', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A36 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A35 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A34 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A33 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A32 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A32', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A25 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A24', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A23 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A23', 'mid-range'],
+    ['samsung', 'Samsung Galaxy A22 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy A22', 'budget'],
+    // Galaxy A-series budget
+    ['samsung', 'Samsung Galaxy A16 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy A15 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy A15', 'budget'],
+    ['samsung', 'Samsung Galaxy A14 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy A14', 'budget'],
+    ['samsung', 'Samsung Galaxy A13 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy A13', 'budget'],
+    ['samsung', 'Samsung Galaxy A12', 'budget'],
+    ['samsung', 'Samsung Galaxy A05s', 'budget'],
+    ['samsung', 'Samsung Galaxy A05', 'budget'],
+    ['samsung', 'Samsung Galaxy A04s', 'budget'],
+    ['samsung', 'Samsung Galaxy A04', 'budget'],
+    // Galaxy M-series
+    ['samsung', 'Samsung Galaxy M55 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy M54 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy M53 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy M52 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy M51', 'mid-range'],
+    ['samsung', 'Samsung Galaxy M35 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy M34 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy M33 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy M32 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy M32', 'budget'],
+    ['samsung', 'Samsung Galaxy M31s', 'budget'],
+    ['samsung', 'Samsung Galaxy M31', 'budget'],
+    ['samsung', 'Samsung Galaxy M21s', 'budget'],
+    ['samsung', 'Samsung Galaxy M21', 'budget'],
+    ['samsung', 'Samsung Galaxy M14 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy M13 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy M12', 'budget'],
+    ['samsung', 'Samsung Galaxy M11', 'budget'],
+    // Galaxy F-series
+    ['samsung', 'Samsung Galaxy F55 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy F54 5G', 'mid-range'],
+    ['samsung', 'Samsung Galaxy F34 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy F23 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy F22', 'budget'],
+    ['samsung', 'Samsung Galaxy F15 5G', 'budget'],
+    ['samsung', 'Samsung Galaxy F14 5G', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // VIVO  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // X-series flagship
+    ['vivo', 'Vivo X200 Ultra', 'flagship'],
+    ['vivo', 'Vivo X200 Pro', 'flagship'],
+    ['vivo', 'Vivo X200', 'flagship'],
+    ['vivo', 'Vivo X100 Ultra', 'flagship'],
+    ['vivo', 'Vivo X100 Pro', 'flagship'],
+    ['vivo', 'Vivo X100', 'flagship'],
+    ['vivo', 'Vivo X90 Pro+', 'flagship'],
+    ['vivo', 'Vivo X90 Pro', 'flagship'],
+    ['vivo', 'Vivo X90', 'flagship'],
+    ['vivo', 'Vivo X80 Pro', 'flagship'],
+    ['vivo', 'Vivo X80', 'flagship'],
+    ['vivo', 'Vivo X70 Pro+', 'flagship'],
+    ['vivo', 'Vivo X70 Pro', 'flagship'],
+    ['vivo', 'Vivo X70', 'flagship'],
+    ['vivo', 'Vivo X60 Pro+', 'flagship'],
+    ['vivo', 'Vivo X60 Pro', 'flagship'],
+    ['vivo', 'Vivo X60', 'mid-range'],
+    ['vivo', 'Vivo X50 Pro+', 'flagship'],
+    ['vivo', 'Vivo X50 Pro', 'mid-range'],
+    ['vivo', 'Vivo X50', 'mid-range'],
+    // V-series mid-range
+    ['vivo', 'Vivo V40 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo V40 5G', 'mid-range'],
+    ['vivo', 'Vivo V40e 5G', 'mid-range'],
+    ['vivo', 'Vivo V30 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo V30 5G', 'mid-range'],
+    ['vivo', 'Vivo V29 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo V29 5G', 'mid-range', 1],
+    ['vivo', 'Vivo V27 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo V27 5G', 'mid-range'],
+    ['vivo', 'Vivo V25 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo V25 5G', 'mid-range'],
+    ['vivo', 'Vivo V23 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo V23 5G', 'mid-range'],
+    ['vivo', 'Vivo V21 5G', 'mid-range'],
+    ['vivo', 'Vivo V20 Pro', 'mid-range'],
+    ['vivo', 'Vivo V20', 'mid-range'],
+    // T-series
+    ['vivo', 'Vivo T3 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo T3 5G', 'mid-range'],
+    ['vivo', 'Vivo T3x 5G', 'budget'],
+    ['vivo', 'Vivo T2 Pro 5G', 'mid-range'],
+    ['vivo', 'Vivo T2 5G', 'mid-range'],
+    ['vivo', 'Vivo T2x 5G', 'budget'],
+    ['vivo', 'Vivo T1 Pro 5G', 'budget'],
+    ['vivo', 'Vivo T1 5G', 'budget'],
+    // Y-series budget
+    ['vivo', 'Vivo Y300 5G', 'mid-range'],
+    ['vivo', 'Vivo Y200 5G', 'mid-range'],
+    ['vivo', 'Vivo Y200e 5G', 'budget'],
+    ['vivo', 'Vivo Y100 5G', 'budget'],
+    ['vivo', 'Vivo Y78 5G', 'budget'],
+    ['vivo', 'Vivo Y56 5G', 'budget'],
+    ['vivo', 'Vivo Y36 5G', 'budget'],
+    ['vivo', 'Vivo Y27s', 'budget'],
+    ['vivo', 'Vivo Y27', 'budget'],
+    ['vivo', 'Vivo Y22s', 'budget'],
+    ['vivo', 'Vivo Y22', 'budget'],
+    ['vivo', 'Vivo Y21s', 'budget'],
+    ['vivo', 'Vivo Y21', 'budget'],
+    ['vivo', 'Vivo Y20G', 'budget'],
+    ['vivo', 'Vivo Y20s', 'budget'],
+    ['vivo', 'Vivo Y20', 'budget'],
+    ['vivo', 'Vivo Y12s', 'budget'],
+    ['vivo', 'Vivo Y12A', 'budget'],
+    ['vivo', 'Vivo Y11s', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // OPPO  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // Find X flagship
+    ['oppo', 'OPPO Find X8 Ultra', 'flagship'],
+    ['oppo', 'OPPO Find X8 Pro', 'flagship'],
+    ['oppo', 'OPPO Find X8', 'flagship'],
+    ['oppo', 'OPPO Find X7 Ultra', 'flagship'],
+    ['oppo', 'OPPO Find X7 Pro', 'flagship'],
+    ['oppo', 'OPPO Find X7', 'flagship'],
+    ['oppo', 'OPPO Find X6 Pro', 'flagship'],
+    ['oppo', 'OPPO Find X6', 'flagship'],
+    ['oppo', 'OPPO Find X5 Pro', 'flagship'],
+    ['oppo', 'OPPO Find X5', 'flagship'],
+    ['oppo', 'OPPO Find X3 Pro', 'flagship'],
+    ['oppo', 'OPPO Find X3', 'flagship'],
+    ['oppo', 'OPPO Find X2 Pro', 'flagship'],
+    ['oppo', 'OPPO Find X2', 'flagship'],
+    // Reno-series mid-range
+    ['oppo', 'OPPO Reno 13 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 13 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 12 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 12 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 12F 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 11 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 11 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 11F 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 10 Pro+ 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 10 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 10 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 8T 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 8 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 8 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 7 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 7 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 6 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 6 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 5 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 5 5G', 'mid-range'],
+    ['oppo', 'OPPO Reno 4 Pro', 'mid-range'],
+    ['oppo', 'OPPO Reno 4', 'mid-range'],
+    // F-series / A-series budget
+    ['oppo', 'OPPO F27 Pro+ 5G', 'mid-range'],
+    ['oppo', 'OPPO F27 5G', 'mid-range'],
+    ['oppo', 'OPPO F25 Pro 5G', 'mid-range'],
+    ['oppo', 'OPPO F23 5G', 'budget'],
+    ['oppo', 'OPPO A3 5G', 'budget'],
+    ['oppo', 'OPPO A3x 5G', 'budget'],
+    ['oppo', 'OPPO A78 5G', 'budget'],
+    ['oppo', 'OPPO A58 5G', 'budget'],
+    ['oppo', 'OPPO A58', 'budget'],
+    ['oppo', 'OPPO A38', 'budget'],
+    ['oppo', 'OPPO A17k', 'budget'],
+    ['oppo', 'OPPO A17', 'budget'],
+    ['oppo', 'OPPO A16s', 'budget'],
+    ['oppo', 'OPPO A15s', 'budget'],
+    ['oppo', 'OPPO A15', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // REALME  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // GT flagship/gaming
+    ['realme', 'Realme GT 7 Pro', 'flagship'],
+    ['realme', 'Realme GT 7', 'gaming'],
+    ['realme', 'Realme GT 6T', 'gaming'],
+    ['realme', 'Realme GT 6', 'gaming'],
+    ['realme', 'Realme GT 5 Pro', 'flagship'],
+    ['realme', 'Realme GT 5', 'gaming'],
+    ['realme', 'Realme GT 3', 'gaming'],
+    ['realme', 'Realme GT 2 Pro', 'flagship'],
+    ['realme', 'Realme GT 2', 'gaming'],
+    ['realme', 'Realme GT Neo 6', 'gaming'],
+    ['realme', 'Realme GT Neo 5', 'gaming'],
+    ['realme', 'Realme GT Neo 3T', 'gaming'],
+    ['realme', 'Realme GT Neo 3', 'gaming'],
+    ['realme', 'Realme GT Neo 2', 'gaming'],
+    ['realme', 'Realme GT Master Edition', 'mid-range'],
+    ['realme', 'Realme GT', 'gaming'],
+    // Number-series mid-range
+    ['realme', 'Realme 14 Pro+ 5G', 'mid-range'],
+    ['realme', 'Realme 14 Pro 5G', 'mid-range'],
+    ['realme', 'Realme 14 5G', 'mid-range'],
+    ['realme', 'Realme 13 Pro+ 5G', 'mid-range'],
+    ['realme', 'Realme 13 Pro 5G', 'mid-range'],
+    ['realme', 'Realme 13 5G', 'budget'],
+    ['realme', 'Realme 12 Pro+ 5G', 'mid-range', 1],
+    ['realme', 'Realme 12 Pro 5G', 'mid-range'],
+    ['realme', 'Realme 12 5G', 'budget'],
+    ['realme', 'Realme 11 Pro+ 5G', 'mid-range'],
+    ['realme', 'Realme 11 Pro 5G', 'mid-range'],
+    ['realme', 'Realme 11 5G', 'budget'],
+    ['realme', 'Realme 10 Pro+ 5G', 'mid-range'],
+    ['realme', 'Realme 10 Pro 5G', 'mid-range'],
+    ['realme', 'Realme 10 5G', 'budget'],
+    ['realme', 'Realme 10 4G', 'budget'],
+    ['realme', 'Realme 9 Pro+ 5G', 'mid-range'],
+    ['realme', 'Realme 9 Pro 5G', 'budget'],
+    ['realme', 'Realme 9 5G', 'budget'],
+    ['realme', 'Realme 9i 5G', 'budget'],
+    ['realme', 'Realme 8 Pro', 'mid-range'],
+    ['realme', 'Realme 8 5G', 'budget'],
+    ['realme', 'Realme 8', 'budget'],
+    ['realme', 'Realme 7 Pro', 'mid-range'],
+    ['realme', 'Realme 7 5G', 'budget'],
+    ['realme', 'Realme 7', 'budget'],
+    ['realme', 'Realme 6 Pro', 'mid-range'],
+    ['realme', 'Realme 6i', 'budget'],
+    ['realme', 'Realme 6', 'budget'],
+    // Narzo-series
+    ['realme', 'Realme Narzo 70 Pro 5G', 'mid-range'],
+    ['realme', 'Realme Narzo 70 5G', 'budget'],
+    ['realme', 'Realme Narzo 70x 5G', 'budget'],
+    ['realme', 'Realme Narzo 60 Pro 5G', 'mid-range'],
+    ['realme', 'Realme Narzo 60 5G', 'budget'],
+    ['realme', 'Realme Narzo 60x 5G', 'budget'],
+    ['realme', 'Realme Narzo 50 Pro 5G', 'mid-range'],
+    ['realme', 'Realme Narzo 50 5G', 'budget'],
+    ['realme', 'Realme Narzo 50A Prime', 'budget'],
+    ['realme', 'Realme Narzo 30 Pro 5G', 'budget'],
+    ['realme', 'Realme Narzo 30', 'budget'],
+    ['realme', 'Realme Narzo 20 Pro', 'budget'],
+    ['realme', 'Realme Narzo 20', 'budget'],
+    // C-series entry
+    ['realme', 'Realme C67 5G', 'budget'],
+    ['realme', 'Realme C67', 'budget'],
+    ['realme', 'Realme C65 5G', 'budget'],
+    ['realme', 'Realme C65', 'budget'],
+    ['realme', 'Realme C63 5G', 'budget'],
+    ['realme', 'Realme C61', 'budget'],
+    ['realme', 'Realme C55', 'budget'],
+    ['realme', 'Realme C53', 'budget'],
+    ['realme', 'Realme C51', 'budget'],
+    ['realme', 'Realme C35', 'budget'],
+    ['realme', 'Realme C33', 'budget'],
+    ['realme', 'Realme C31', 'budget'],
+    ['realme', 'Realme C30s', 'budget'],
+    ['realme', 'Realme C30', 'budget'],
+    ['realme', 'Realme C25Y', 'budget'],
+    ['realme', 'Realme C25s', 'budget'],
+    ['realme', 'Realme C21Y', 'budget'],
+    ['realme', 'Realme C21', 'budget'],
+    ['realme', 'Realme C20', 'budget'],
+    ['realme', 'Realme C15', 'budget'],
+    ['realme', 'Realme C12', 'budget'],
+    ['realme', 'Realme C11 2021', 'budget'],
+    ['realme', 'Realme C11', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // REDMI  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // Note Pro+ series
+    ['redmi', 'Redmi Note 14 Pro+ 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 14 Pro 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 14 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 14 4G', 'budget'],
+    ['redmi', 'Redmi Note 13 Pro+ 5G', 'mid-range', 1],
+    ['redmi', 'Redmi Note 13 Pro 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 13 5G', 'budget'],
+    ['redmi', 'Redmi Note 13 4G', 'budget'],
+    ['redmi', 'Redmi Note 12 Pro+ 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 12 Pro 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 12 5G', 'budget'],
+    ['redmi', 'Redmi Note 12 4G', 'budget'],
+    ['redmi', 'Redmi Note 11 Pro+ 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 11 Pro 5G', 'mid-range'],
+    ['redmi', 'Redmi Note 11 5G', 'budget'],
+    ['redmi', 'Redmi Note 11s 5G', 'budget'],
+    ['redmi', 'Redmi Note 11s', 'budget'],
+    ['redmi', 'Redmi Note 11', 'budget'],
+    ['redmi', 'Redmi Note 10 Pro Max', 'mid-range'],
+    ['redmi', 'Redmi Note 10 Pro', 'mid-range'],
+    ['redmi', 'Redmi Note 10 5G', 'budget'],
+    ['redmi', 'Redmi Note 10s', 'budget'],
+    ['redmi', 'Redmi Note 10', 'budget'],
+    ['redmi', 'Redmi Note 9 Pro Max', 'mid-range'],
+    ['redmi', 'Redmi Note 9 Pro', 'mid-range'],
+    ['redmi', 'Redmi Note 9 5G', 'budget'],
+    ['redmi', 'Redmi Note 9s', 'budget'],
+    ['redmi', 'Redmi Note 9', 'budget'],
+    ['redmi', 'Redmi Note 8 Pro', 'mid-range'],
+    ['redmi', 'Redmi Note 8', 'budget'],
+    // Redmi main series
+    ['redmi', 'Redmi 14C 5G', 'budget'],
+    ['redmi', 'Redmi 14C', 'budget'],
+    ['redmi', 'Redmi 13C 5G', 'budget'],
+    ['redmi', 'Redmi 13C', 'budget'],
+    ['redmi', 'Redmi 13 5G', 'budget'],
+    ['redmi', 'Redmi 12 5G', 'budget'],
+    ['redmi', 'Redmi 12 4G', 'budget'],
+    ['redmi', 'Redmi 11 Prime 5G', 'budget'],
+    ['redmi', 'Redmi 11 Prime 4G', 'budget'],
+    ['redmi', 'Redmi 10 5G', 'budget'],
+    ['redmi', 'Redmi 10C', 'budget'],
+    ['redmi', 'Redmi 10A', 'budget'],
+    ['redmi', 'Redmi 10', 'budget'],
+    ['redmi', 'Redmi 9C NFC', 'budget'],
+    ['redmi', 'Redmi 9C', 'budget'],
+    ['redmi', 'Redmi 9A Sport', 'budget'],
+    ['redmi', 'Redmi 9A', 'budget'],
+    ['redmi', 'Redmi 9', 'budget'],
+    // Redmi A-series entry
+    ['redmi', 'Redmi A3x', 'budget'],
+    ['redmi', 'Redmi A3', 'budget'],
+    ['redmi', 'Redmi A2+', 'budget'],
+    ['redmi', 'Redmi A2', 'budget'],
+    ['redmi', 'Redmi A1+', 'budget'],
+    ['redmi', 'Redmi A1', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // XIAOMI  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // Xiaomi 15-series
+    ['xiaomi', 'Xiaomi 15 Ultra', 'flagship'],
+    ['xiaomi', 'Xiaomi 15 Pro', 'flagship'],
+    ['xiaomi', 'Xiaomi 15', 'flagship'],
+    // Xiaomi 14-series
+    ['xiaomi', 'Xiaomi 14 Ultra', 'flagship'],
+    ['xiaomi', 'Xiaomi 14 Pro', 'flagship'],
+    ['xiaomi', 'Xiaomi 14', 'flagship'],
+    ['xiaomi', 'Xiaomi 14 Civi', 'mid-range'],
+    // Xiaomi 13-series
+    ['xiaomi', 'Xiaomi 13 Ultra', 'flagship'],
+    ['xiaomi', 'Xiaomi 13 Pro', 'flagship'],
+    ['xiaomi', 'Xiaomi 13', 'flagship'],
+    ['xiaomi', 'Xiaomi 13T Pro', 'flagship'],
+    ['xiaomi', 'Xiaomi 13T', 'mid-range'],
+    ['xiaomi', 'Xiaomi 13 Lite', 'mid-range'],
+    // Xiaomi 12-series
+    ['xiaomi', 'Xiaomi 12 Pro', 'flagship'],
+    ['xiaomi', 'Xiaomi 12', 'flagship'],
+    ['xiaomi', 'Xiaomi 12T Pro', 'flagship'],
+    ['xiaomi', 'Xiaomi 12T', 'mid-range'],
+    ['xiaomi', 'Xiaomi 12 Lite', 'mid-range'],
+    ['xiaomi', 'Xiaomi 12S Ultra', 'flagship'],
+    // Xiaomi 11-series
+    ['xiaomi', 'Xiaomi 11T Pro 5G', 'flagship'],
+    ['xiaomi', 'Xiaomi 11T 5G', 'mid-range'],
+    ['xiaomi', 'Xiaomi 11 Ultra', 'flagship'],
+    ['xiaomi', 'Xiaomi 11i HyperCharge 5G', 'mid-range'],
+    ['xiaomi', 'Xiaomi 11i 5G', 'mid-range'],
+    ['xiaomi', 'Xiaomi 11 Lite NE 5G', 'mid-range'],
+    // Xiaomi 10-series
+    ['xiaomi', 'Xiaomi 10T Pro 5G', 'flagship'],
+    ['xiaomi', 'Xiaomi 10T 5G', 'mid-range'],
+    ['xiaomi', 'Xiaomi 10T Lite 5G', 'budget'],
+    ['xiaomi', 'Xiaomi 10 Pro', 'flagship'],
+    ['xiaomi', 'Xiaomi 10', 'flagship'],
+    // HyperOS / Civi
+    ['xiaomi', 'Xiaomi Civi 4 Pro', 'mid-range'],
+    ['xiaomi', 'Xiaomi Civi 3', 'mid-range'],
+    ['xiaomi', 'Xiaomi Civi 2', 'mid-range'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // POCO  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // F-series gaming
+    ['poco', 'POCO F7 Ultra', 'gaming'],
+    ['poco', 'POCO F7 Pro', 'gaming'],
+    ['poco', 'POCO F7', 'gaming'],
+    ['poco', 'POCO F6 Pro', 'gaming'],
+    ['poco', 'POCO F6', 'gaming'],
+    ['poco', 'POCO F5 Pro', 'gaming'],
+    ['poco', 'POCO F5', 'gaming'],
+    ['poco', 'POCO F4 GT', 'gaming'],
+    ['poco', 'POCO F4', 'gaming'],
+    ['poco', 'POCO F3 GT', 'gaming'],
+    ['poco', 'POCO F3', 'gaming'],
+    ['poco', 'POCO F2 Pro', 'gaming'],
+    // X-series mid-range
+    ['poco', 'POCO X7 Pro', 'mid-range', 1],
+    ['poco', 'POCO X7', 'mid-range'],
+    ['poco', 'POCO X6 Pro', 'mid-range'],
+    ['poco', 'POCO X6', 'mid-range'],
+    ['poco', 'POCO X5 Pro 5G', 'mid-range'],
+    ['poco', 'POCO X5 5G', 'mid-range'],
+    ['poco', 'POCO X4 GT', 'mid-range'],
+    ['poco', 'POCO X4 Pro 5G', 'mid-range'],
+    ['poco', 'POCO X3 GT', 'mid-range'],
+    ['poco', 'POCO X3 Pro', 'mid-range'],
+    ['poco', 'POCO X3 NFC', 'mid-range'],
+    ['poco', 'POCO X3', 'mid-range'],
+    ['poco', 'POCO X2', 'mid-range'],
+    // M-series budget
+    ['poco', 'POCO M7 Pro 5G', 'budget'],
+    ['poco', 'POCO M7', 'budget'],
+    ['poco', 'POCO M6 Pro 5G', 'budget'],
+    ['poco', 'POCO M6 Pro 4G', 'budget'],
+    ['poco', 'POCO M6 5G', 'budget'],
+    ['poco', 'POCO M6 4G', 'budget'],
+    ['poco', 'POCO M5s', 'budget'],
+    ['poco', 'POCO M5', 'budget'],
+    ['poco', 'POCO M4 Pro 5G', 'budget'],
+    ['poco', 'POCO M4 Pro 4G', 'budget'],
+    ['poco', 'POCO M4 5G', 'budget'],
+    ['poco', 'POCO M3 Pro 5G', 'budget'],
+    ['poco', 'POCO M3', 'budget'],
+    ['poco', 'POCO M2 Pro', 'budget'],
+    ['poco', 'POCO M2', 'budget'],
+    // C-series entry
+    ['poco', 'POCO C75 5G', 'budget'],
+    ['poco', 'POCO C75', 'budget'],
+    ['poco', 'POCO C65', 'budget'],
+    ['poco', 'POCO C61', 'budget'],
+    ['poco', 'POCO C55', 'budget'],
+    ['poco', 'POCO C51', 'budget'],
+    ['poco', 'POCO C50', 'budget'],
+    ['poco', 'POCO C40', 'budget'],
+    ['poco', 'POCO C31', 'budget'],
+    ['poco', 'POCO C3', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // iQOO  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    ['iqoo', 'iQOO 13', 'flagship'],
+    ['iqoo', 'iQOO 12', 'flagship'],
+    ['iqoo', 'iQOO 11 5G', 'flagship'],
+    ['iqoo', 'iQOO 11s 5G', 'flagship'],
+    ['iqoo', 'iQOO 10 Pro 5G', 'flagship'],
+    ['iqoo', 'iQOO 10 5G', 'flagship'],
+    ['iqoo', 'iQOO 9T 5G', 'flagship'],
+    ['iqoo', 'iQOO 9 Pro 5G', 'flagship'],
+    ['iqoo', 'iQOO 9 5G', 'flagship'],
+    ['iqoo', 'iQOO 9 SE 5G', 'mid-range'],
+    ['iqoo', 'iQOO 8 Pro 5G', 'flagship'],
+    ['iqoo', 'iQOO 8 5G', 'flagship'],
+    ['iqoo', 'iQOO 7 Legend 5G', 'gaming'],
+    ['iqoo', 'iQOO 7 5G', 'gaming'],
+    ['iqoo', 'iQOO 3 5G', 'gaming'],
+    // Neo-series gaming mid-range
+    ['iqoo', 'iQOO Neo 10R 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 10 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 9 Pro 5G', 'gaming', 1],
+    ['iqoo', 'iQOO Neo 9 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 8 Pro 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 8 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 7 Pro 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 7 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 7 SE 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 6 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 6 SE 5G', 'gaming'],
+    ['iqoo', 'iQOO Neo 5 5G', 'gaming'],
+    // Z-series mid-range
+    ['iqoo', 'iQOO Z9 Turbo+ 5G', 'gaming'],
+    ['iqoo', 'iQOO Z9 Turbo 5G', 'gaming'],
+    ['iqoo', 'iQOO Z9 5G', 'mid-range'],
+    ['iqoo', 'iQOO Z9x 5G', 'budget'],
+    ['iqoo', 'iQOO Z9 Lite 5G', 'budget'],
+    ['iqoo', 'iQOO Z7 Pro 5G', 'mid-range'],
+    ['iqoo', 'iQOO Z7 5G', 'mid-range'],
+    ['iqoo', 'iQOO Z7 Lite 5G', 'budget'],
+    ['iqoo', 'iQOO Z7s 5G', 'budget'],
+    ['iqoo', 'iQOO Z6 Pro 5G', 'mid-range'],
+    ['iqoo', 'iQOO Z6 5G', 'budget'],
+    ['iqoo', 'iQOO Z6 Lite 5G', 'budget'],
+    ['iqoo', 'iQOO Z5 5G', 'budget'],
+    ['iqoo', 'iQOO Z3 5G', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // OnePlus  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // Flagship
+    ['oneplus', 'OnePlus 13', 'flagship'],
+    ['oneplus', 'OnePlus 13R', 'gaming'],
+    ['oneplus', 'OnePlus 12', 'flagship', 1],
+    ['oneplus', 'OnePlus 12R', 'gaming'],
+    ['oneplus', 'OnePlus 11 5G', 'flagship'],
+    ['oneplus', 'OnePlus 11R 5G', 'gaming'],
+    ['oneplus', 'OnePlus 10 Pro 5G', 'flagship'],
+    ['oneplus', 'OnePlus 10T 5G', 'flagship'],
+    ['oneplus', 'OnePlus 10R 5G', 'gaming'],
+    ['oneplus', 'OnePlus 9 Pro 5G', 'flagship'],
+    ['oneplus', 'OnePlus 9RT 5G', 'gaming'],
+    ['oneplus', 'OnePlus 9R 5G', 'gaming'],
+    ['oneplus', 'OnePlus 9 5G', 'flagship'],
+    ['oneplus', 'OnePlus 8T', 'flagship'],
+    ['oneplus', 'OnePlus 8 Pro', 'flagship'],
+    ['oneplus', 'OnePlus 8', 'flagship'],
+    // Nord-series mid-range
+    ['oneplus', 'OnePlus Nord 4 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord CE 4 Lite 5G', 'budget'],
+    ['oneplus', 'OnePlus Nord CE 4 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord 3 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord CE 3 Lite 5G', 'budget'],
+    ['oneplus', 'OnePlus Nord CE 3 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord 2T 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord CE 2 Lite 5G', 'budget'],
+    ['oneplus', 'OnePlus Nord CE 2 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord CE 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord N200 5G', 'budget'],
+    ['oneplus', 'OnePlus Nord N20 SE', 'budget'],
+    ['oneplus', 'OnePlus Nord N10 5G', 'budget'],
+    ['oneplus', 'OnePlus Nord 2 5G', 'mid-range'],
+    ['oneplus', 'OnePlus Nord', 'mid-range'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // MOTOROLA  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // Edge flagship
+    ['motorola', 'Motorola Edge 60 Ultra', 'flagship'],
+    ['motorola', 'Motorola Edge 60 Pro', 'flagship'],
+    ['motorola', 'Motorola Edge 60', 'mid-range'],
+    ['motorola', 'Motorola Edge 60 Fusion', 'mid-range'],
+    ['motorola', 'Motorola Edge 50 Ultra', 'flagship'],
+    ['motorola', 'Motorola Edge 50 Pro', 'flagship'],
+    ['motorola', 'Motorola Edge 50 Neo', 'mid-range'],
+    ['motorola', 'Motorola Edge 50 Fusion', 'mid-range'],
+    ['motorola', 'Motorola Edge 50', 'mid-range'],
+    ['motorola', 'Motorola Edge 40 Neo', 'mid-range'],
+    ['motorola', 'Motorola Edge 40 Pro', 'flagship'],
+    ['motorola', 'Motorola Edge 40', 'mid-range'],
+    ['motorola', 'Motorola Edge 30 Ultra', 'flagship'],
+    ['motorola', 'Motorola Edge 30 Pro', 'flagship'],
+    ['motorola', 'Motorola Edge 30 Fusion', 'mid-range'],
+    ['motorola', 'Motorola Edge 30 Neo', 'mid-range'],
+    ['motorola', 'Motorola Edge 30', 'mid-range'],
+    ['motorola', 'Motorola Edge 20 Pro', 'mid-range'],
+    ['motorola', 'Motorola Edge 20 Fusion', 'mid-range'],
+    ['motorola', 'Motorola Edge 20', 'mid-range'],
+    // Razr foldable
+    ['motorola', 'Motorola Razr 50 Ultra', 'flagship'],
+    ['motorola', 'Motorola Razr 50', 'flagship'],
+    ['motorola', 'Motorola Razr 40 Ultra', 'flagship'],
+    ['motorola', 'Motorola Razr 40', 'flagship'],
+    // Moto G-series mid
+    ['motorola', 'Motorola Moto G85 5G', 'mid-range'],
+    ['motorola', 'Motorola Moto G84 5G', 'mid-range'],
+    ['motorola', 'Motorola Moto G64 5G', 'mid-range'],
+    ['motorola', 'Motorola Moto G54 5G', 'budget'],
+    ['motorola', 'Motorola Moto G34 5G', 'budget'],
+    ['motorola', 'Motorola Moto G24 5G', 'budget'],
+    ['motorola', 'Motorola Moto G24', 'budget'],
+    ['motorola', 'Motorola Moto G14', 'budget'],
+    ['motorola', 'Motorola Moto G13', 'budget'],
+    ['motorola', 'Motorola Moto G73 5G', 'mid-range'],
+    ['motorola', 'Motorola Moto G72', 'budget'],
+    ['motorola', 'Motorola Moto G62 5G', 'budget'],
+    ['motorola', 'Motorola Moto G52', 'budget'],
+    ['motorola', 'Motorola Moto G42', 'budget'],
+    ['motorola', 'Motorola Moto G32', 'budget'],
+    ['motorola', 'Motorola Moto G22', 'budget'],
+    ['motorola', 'Motorola Moto G82 5G', 'mid-range'],
+    ['motorola', 'Motorola Moto G71 5G', 'budget'],
+    ['motorola', 'Motorola Moto G51 5G', 'budget'],
+    ['motorola', 'Motorola Moto G41', 'budget'],
+    ['motorola', 'Motorola Moto G31', 'budget'],
+    ['motorola', 'Motorola Moto G20', 'budget'],
+    ['motorola', 'Motorola Moto G10', 'budget'],
+    ['motorola', 'Motorola Moto G60s', 'budget'],
+    ['motorola', 'Motorola Moto G60', 'budget'],
+    ['motorola', 'Motorola Moto G40 Fusion', 'budget'],
+    // Moto E-series entry
+    ['motorola', 'Motorola Moto E40', 'budget'],
+    ['motorola', 'Motorola Moto E32s', 'budget'],
+    ['motorola', 'Motorola Moto E22s', 'budget'],
+    ['motorola', 'Motorola Moto E22i', 'budget'],
+    ['motorola', 'Motorola Moto E13', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // TECNO  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    ['tecno', 'TECNO Phantom V Fold 2 5G', 'flagship'],
+    ['tecno', 'TECNO Phantom V Flip 5G', 'flagship'],
+    ['tecno', 'TECNO Phantom X2 Pro 5G', 'flagship'],
+    ['tecno', 'TECNO Phantom X2 5G', 'flagship'],
+    ['tecno', 'TECNO Phantom X', 'flagship'],
+    ['tecno', 'TECNO Pova 6 Pro 5G', 'gaming'],
+    ['tecno', 'TECNO Pova 6 5G', 'gaming'],
+    ['tecno', 'TECNO Pova 5 Pro 5G', 'gaming'],
+    ['tecno', 'TECNO Pova 5 5G', 'gaming'],
+    ['tecno', 'TECNO Pova 4 Pro', 'gaming'],
+    ['tecno', 'TECNO Pova 4', 'gaming'],
+    ['tecno', 'TECNO Pova 3', 'budget'],
+    ['tecno', 'TECNO Pova 2', 'budget'],
+    ['tecno', 'TECNO Pova', 'budget'],
+    ['tecno', 'TECNO Camon 30 Premier 5G', 'mid-range'],
+    ['tecno', 'TECNO Camon 30 Pro 5G', 'mid-range'],
+    ['tecno', 'TECNO Camon 30 5G', 'mid-range'],
+    ['tecno', 'TECNO Camon 30 4G', 'mid-range'],
+    ['tecno', 'TECNO Camon 20 Premier 5G', 'mid-range'],
+    ['tecno', 'TECNO Camon 20 Pro 5G', 'mid-range'],
+    ['tecno', 'TECNO Camon 20 5G', 'mid-range'],
+    ['tecno', 'TECNO Camon 19 Pro 5G', 'mid-range'],
+    ['tecno', 'TECNO Camon 19', 'budget'],
+    ['tecno', 'TECNO Camon 18 Premier', 'budget'],
+    ['tecno', 'TECNO Camon 17P', 'budget'],
+    ['tecno', 'TECNO Camon 17', 'budget'],
+    ['tecno', 'TECNO Spark 20 Pro+ 5G', 'budget'],
+    ['tecno', 'TECNO Spark 20 Pro 5G', 'budget'],
+    ['tecno', 'TECNO Spark 20 5G', 'budget'],
+    ['tecno', 'TECNO Spark 20 4G', 'budget'],
+    ['tecno', 'TECNO Spark 10 Pro 5G', 'budget'],
+    ['tecno', 'TECNO Spark 10 5G', 'budget'],
+    ['tecno', 'TECNO Spark 10', 'budget'],
+    ['tecno', 'TECNO Spark Go 2024', 'budget'],
+    ['tecno', 'TECNO Spark Go 2023', 'budget'],
+    ['tecno', 'TECNO Pop 8', 'budget'],
+    ['tecno', 'TECNO Pop 7 Pro', 'budget'],
+    ['tecno', 'TECNO Pop 6 Pro', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // INFINIX  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    ['infinix', 'Infinix GT 20 Pro 5G', 'gaming'],
+    ['infinix', 'Infinix GT 10 Pro 5G', 'gaming'],
+    ['infinix', 'Infinix Zero 40 5G', 'mid-range'],
+    ['infinix', 'Infinix Zero 40 4G', 'mid-range'],
+    ['infinix', 'Infinix Zero 30 5G', 'mid-range'],
+    ['infinix', 'Infinix Zero 30 4G', 'mid-range'],
+    ['infinix', 'Infinix Zero 20', 'mid-range'],
+    ['infinix', 'Infinix Zero 5G 2023', 'mid-range'],
+    ['infinix', 'Infinix Zero X Neo', 'mid-range'],
+    ['infinix', 'Infinix Zero X Pro', 'mid-range'],
+    ['infinix', 'Infinix Note 40 Pro+ 5G', 'mid-range'],
+    ['infinix', 'Infinix Note 40 Pro 5G', 'mid-range'],
+    ['infinix', 'Infinix Note 40 5G', 'mid-range'],
+    ['infinix', 'Infinix Note 40 4G', 'mid-range'],
+    ['infinix', 'Infinix Note 30 Pro 5G', 'mid-range'],
+    ['infinix', 'Infinix Note 30 5G', 'mid-range'],
+    ['infinix', 'Infinix Note 30 4G', 'mid-range'],
+    ['infinix', 'Infinix Note 30 VIP', 'mid-range'],
+    ['infinix', 'Infinix Note 12 Pro 5G', 'budget'],
+    ['infinix', 'Infinix Note 12 5G', 'budget'],
+    ['infinix', 'Infinix Note 12 G96', 'budget'],
+    ['infinix', 'Infinix Note 12', 'budget'],
+    ['infinix', 'Infinix Note 11 Pro', 'budget'],
+    ['infinix', 'Infinix Note 11s', 'budget'],
+    ['infinix', 'Infinix Note 10 Pro NFC', 'budget'],
+    ['infinix', 'Infinix Note 10 Pro', 'budget'],
+    ['infinix', 'Infinix Note 10', 'budget'],
+    ['infinix', 'Infinix Hot 50 Pro+ 5G', 'budget'],
+    ['infinix', 'Infinix Hot 50 5G', 'budget'],
+    ['infinix', 'Infinix Hot 50 4G', 'budget'],
+    ['infinix', 'Infinix Hot 40 Pro 5G', 'budget'],
+    ['infinix', 'Infinix Hot 40 5G', 'budget'],
+    ['infinix', 'Infinix Hot 40 4G', 'budget'],
+    ['infinix', 'Infinix Hot 40i', 'budget'],
+    ['infinix', 'Infinix Hot 30 5G', 'budget'],
+    ['infinix', 'Infinix Hot 30 4G', 'budget'],
+    ['infinix', 'Infinix Hot 30i', 'budget'],
+    ['infinix', 'Infinix Hot 20 5G', 'budget'],
+    ['infinix', 'Infinix Hot 20 4G', 'budget'],
+    ['infinix', 'Infinix Hot 20i', 'budget'],
+    ['infinix', 'Infinix Hot 20s', 'budget'],
+    ['infinix', 'Infinix Hot 12 Pro', 'budget'],
+    ['infinix', 'Infinix Hot 12', 'budget'],
+    ['infinix', 'Infinix Hot 12 Play NFC', 'budget'],
+    ['infinix', 'Infinix Hot 11 2022', 'budget'],
+    ['infinix', 'Infinix Hot 11s NFC', 'budget'],
+    ['infinix', 'Infinix Hot 11s', 'budget'],
+    ['infinix', 'Infinix Smart 8 HD', 'budget'],
+    ['infinix', 'Infinix Smart 8 Plus', 'budget'],
+    ['infinix', 'Infinix Smart 8', 'budget'],
+    ['infinix', 'Infinix Smart 7', 'budget'],
+    ['infinix', 'Infinix Smart 6 Plus', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // NOTHING  (2022–2026)
+    // ═══════════════════════════════════════════════════════════════
+    ['nothing', 'Nothing Phone (3)', 'flagship'],
+    ['nothing', 'Nothing Phone (3a) Pro', 'mid-range'],
+    ['nothing', 'Nothing Phone (3a)', 'mid-range'],
+    ['nothing', 'Nothing Phone (2a) Plus', 'mid-range'],
+    ['nothing', 'Nothing Phone (2a)', 'mid-range'],
+    ['nothing', 'Nothing Phone (2)', 'flagship'],
+    ['nothing', 'Nothing Phone (1)', 'mid-range'],
+    ['nothing', 'Nothing CMF Phone 2 Pro', 'budget'],
+    ['nothing', 'Nothing CMF Phone 2', 'budget'],
+    ['nothing', 'Nothing CMF Phone 1', 'budget'],
+
+    // ═══════════════════════════════════════════════════════════════
+    // APPLE  (2020–2026)
+    // ═══════════════════════════════════════════════════════════════
+    // iPhone 17-series
+    ['apple', 'iPhone 17 Pro Max', 'flagship'],
+    ['apple', 'iPhone 17 Pro', 'flagship'],
+    ['apple', 'iPhone 17 Plus', 'flagship'],
+    ['apple', 'iPhone 17', 'flagship'],
+    // iPhone 16-series
+    ['apple', 'iPhone 16 Pro Max', 'flagship'],
+    ['apple', 'iPhone 16 Pro', 'flagship'],
+    ['apple', 'iPhone 16 Plus', 'flagship'],
+    ['apple', 'iPhone 16', 'flagship'],
+    // iPhone 15-series
+    ['apple', 'iPhone 15 Pro Max', 'flagship', 1],
+    ['apple', 'iPhone 15 Pro', 'flagship'],
+    ['apple', 'iPhone 15 Plus', 'flagship'],
+    ['apple', 'iPhone 15', 'flagship'],
+    // iPhone 14-series
+    ['apple', 'iPhone 14 Pro Max', 'flagship'],
+    ['apple', 'iPhone 14 Pro', 'flagship'],
+    ['apple', 'iPhone 14 Plus', 'flagship'],
+    ['apple', 'iPhone 14', 'flagship'],
+    // iPhone 13-series
+    ['apple', 'iPhone 13 Pro Max', 'flagship'],
+    ['apple', 'iPhone 13 Pro', 'flagship'],
+    ['apple', 'iPhone 13 mini', 'mid-range'],
+    ['apple', 'iPhone 13', 'flagship'],
+    // iPhone 12-series
+    ['apple', 'iPhone 12 Pro Max', 'flagship'],
+    ['apple', 'iPhone 12 Pro', 'flagship'],
+    ['apple', 'iPhone 12 mini', 'mid-range'],
+    ['apple', 'iPhone 12', 'flagship'],
+    // iPhone 11-series
+    ['apple', 'iPhone 11 Pro Max', 'flagship'],
+    ['apple', 'iPhone 11 Pro', 'flagship'],
+    ['apple', 'iPhone 11', 'flagship'],
+    // iPhone SE
+    ['apple', 'iPhone SE (4th generation)', 'mid-range'],
+    ['apple', 'iPhone SE (3rd generation)', 'mid-range'],
+    ['apple', 'iPhone SE (2nd generation)', 'mid-range'],
+  ];
+
+  const phones = P.map(([brandId, name, category, featured]) => ({
+    id: slug(name.replace(/\+/g, ' plus ')), brandId, name, category, featured: !!featured, published: true, demo: true
+  }));
+
+  const updates = [
+    { id: 'd1', date: '2026-12-05', title: 'Samsung Galaxy S, A, M, F and Z series added', phoneId: 'samsung-galaxy-s24-ultra',
+      body: 'Phones from 2020 to 2026 are now listed, from the Galaxy S25 Ultra down to budget A and M models.' },
+    { id: 'd2', date: '2026-12-04', title: 'POCO, Redmi and Xiaomi full range added', phoneId: 'poco-x7-pro',
+      body: 'POCO F, X, M and C series, every Redmi Note generation and Xiaomi 10 to 15 series are now searchable.' },
+    { id: 'd3', date: '2026-12-03', title: 'iQOO and OnePlus gaming phones added', phoneId: 'iqoo-neo-9-pro-5g',
+      body: 'iQOO Z, Neo and numbered series plus OnePlus flagships and the Nord family are in the database.' },
+    { id: 'd4', date: '2026-12-02', title: 'iPhone 11 to iPhone 17 added', phoneId: 'iphone-15-pro-max',
+      body: 'Every iPhone from 2019 to 2025, including SE models. Tested settings carry a green Verified badge.' },
+    { id: 'd5', date: '2026-12-01', title: 'Vivo, OPPO and Realme ranges added', phoneId: 'realme-gt-7-pro',
+      body: 'Vivo X, V, T and Y series, OPPO Find X, Reno, F and A series and Realme GT, Number, Narzo and C series.' },
+    { id: 'd6', date: '2026-11-30', title: 'TECNO, Infinix and Nothing added', phoneId: 'infinix-gt-20-pro-5g',
+      body: 'TECNO Phantom, Pova, Camon and Spark, Infinix GT, Zero, Note and Hot, and all Nothing phones.' }
+  ];
+
+  /* ---- deterministic pseudo-random placeholder numbers (NOT real settings) ---- */
+  function hash(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  function rng(a) { return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  const RANGES = { general: [82, 100], redDot: [78, 100], scope2x: [72, 98], scope4x: [66, 96], sniper: [58, 94], freeLook: [60, 100] };
+
+  function config(phone) {
+    const r = rng(hash(phone.id));
+    const values = {};
+    Object.keys(RANGES).forEach((k) => { const [a, b] = RANGES[k]; values[k] = Math.round(a + r() * (b - a)); });
+    return {
+      phoneId: phone.id, status: 'demo', values,
+      dpi: null,
+      dpiNote: 'No tested DPI yet — keep your phone\'s default DPI.',
+      fireSize: Math.round(42 + r() * 22),
+      updatedAt: DEMO_DATE, testedBy: null, notes: ''
+    };
+  }
+
+  S.demo = { brands, phones, updates, config, generated: DEMO_DATE };
+})();
+
+/* ===== store.js ===== */
+/* ==========================================================================
+   SNSI MAKER — data layer.
+
+   One place that knows where data comes from:
+     - VERIFIED settings  -> Supabase table `sensitivity_configs` (status='verified')
+     - Phone catalogue    -> Supabase tables `brands` + `phones` (once you add any)
+     - DEMO fallback      -> assets/js/data-demo.js (clearly labelled everywhere)
+
+   The UI only talks to SNSI.store, so swapping the backend later is easy.
+   ========================================================================== */
+(function () {
+  'use strict';
+  const S = (window.SNSI = window.SNSI || {});
+  const U = S.util;
+  const cfg = S.config || {};
+  const D = S.demo || { brands: [], phones: [], updates: [], config: () => null };
+
+  const CATS = [
+    { id: 'flagship', label: 'Flagship' },
+    { id: 'gaming', label: 'Gaming' },
+    { id: 'mid-range', label: 'Mid-Range' },
+    { id: 'budget', label: 'Budget' }
+  ];
+  const KEYS = [
+    { key: 'general', col: 'general', label: 'General' },
+    { key: 'redDot', col: 'red_dot', label: 'Red Dot' },
+    { key: 'scope2x', col: 'scope_2x', label: '2X Scope' },
+    { key: 'scope4x', col: 'scope_4x', label: '4X Scope' },
+    { key: 'sniper', col: 'sniper', label: 'Sniper Scope' },
+    { key: 'freeLook', col: 'free_look', label: 'Free Look' }
+  ];
+
+  const configured = /^https:\/\/[^\s]+$/.test(cfg.SUPABASE_URL || '') && !!cfg.SUPABASE_ANON_KEY;
+  const st = { ready: false, catalog: 'demo', error: '', brands: [], phones: [], updates: [], verified: new Map(), brandMap: new Map(), phoneMap: new Map() };
+  let clientPromise = null;
+  let initPromise = null;
+
+  function loadLib() {
+    return new Promise((resolve, reject) => {
+      if (window.supabase && window.supabase.createClient) return resolve(window.supabase);
+      const s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js'; // pinned exact version (no silent upgrades)
+      s.async = true;
+      s.onload = () => (window.supabase ? resolve(window.supabase) : reject(new Error('Supabase library failed to initialise')));
+      s.onerror = () => reject(new Error('Could not load the Supabase library (network blocked?)'));
+      document.head.appendChild(s);
+    });
+  }
+  function client() {
+    if (!configured) return Promise.reject(new Error('Supabase is not configured'));
+    if (!clientPromise) {
+      clientPromise = loadLib().then((lib) => lib.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_ANON_KEY, { auth: { persistSession: true, autoRefreshToken: true } }));
+      clientPromise.catch(() => { clientPromise = null; });
+    }
+    return clientPromise;
+  }
+
+  function rowToConfig(r) {
+    return {
+      phoneId: r.phone_id, status: 'verified',
+      values: { general: r.general, redDot: r.red_dot, scope2x: r.scope_2x, scope4x: r.scope_4x, sniper: r.sniper, freeLook: r.free_look },
+      dpi: r.recommended_dpi, dpiNote: r.dpi_note || '', fireSize: r.fire_button_size,
+      updatedAt: r.updated_at, testedBy: r.tested_by || null, notes: r.notes || ''
+    };
+  }
+
+  function index() {
+    st.brandMap = new Map(st.brands.map((b) => [b.id, b]));
+    st.phones = st.phones.filter((p) => st.brandMap.has(p.brandId));
+    st.phones.forEach((p) => {
+      const b = st.brandMap.get(p.brandId);
+      p._nn = U.norm(p.name);
+      p._n = U.norm(b.name + ' ' + p.name);
+      p._c = p._n.replace(/ /g, '');
+    });
+    st.phoneMap = new Map(st.phones.map((p) => [p.id, p]));
+  }
+
+  function useDemo(errMsg) {
+    st.catalog = 'demo';
+    st.error = errMsg || '';
+    st.brands = D.brands.map((b) => Object.assign({}, b));
+    st.phones = D.phones.map((p) => Object.assign({}, p));
+    st.updates = D.updates.map((u) => Object.assign({}, u));
+    st.verified = new Map();
+    index();
+  }
+
+  async function load() {
+    if (!configured) { useDemo(); st.ready = true; return st; }
+    try {
+      const sb = await client();
+      const [b, p, c, u] = await Promise.all([
+        sb.from('brands').select('*').eq('active', true).order('sort_order').order('name'),
+        sb.from('phones').select('*').eq('published', true).order('name'),
+        sb.from('sensitivity_configs').select('*').eq('status', 'verified'),
+        sb.from('updates').select('*').eq('published', true).order('created_at', { ascending: false }).limit(20)
+      ]);
+      const err = b.error || p.error || c.error || u.error;
+      if (err) throw err;
+      if (b.data.length && p.data.length) {
+        st.catalog = 'live';
+        st.brands = b.data.map((r) => ({ id: r.id, name: r.name, sort: r.sort_order, active: r.active }));
+        st.phones = p.data.map((r) => ({ id: r.id, brandId: r.brand_id, name: r.name, category: r.category, featured: r.featured, published: r.published }));
+        st.updates = u.data.map((r) => ({ id: r.id, date: r.created_at, title: r.title, body: r.body || '', phoneId: r.phone_id }));
+        st.verified = new Map(c.data.map((r) => [r.phone_id, rowToConfig(r)]));
+        st.error = '';
+        index();
+      } else {
+        useDemo(); // database reachable but empty -> demo catalogue until admin adds phones
+      }
+    } catch (e) {
+      try { console.warn('[SNSI] live data unavailable', e && e.message); } catch (_) { /* ignore */ }
+      useDemo('Live database is unreachable — showing demo data.');
+    }
+    st.ready = true;
+    return st;
+  }
+
+  const store = {
+    configured, CATS, KEYS, client,
+    init() { if (!initPromise) initPromise = load(); return initPromise; },
+    reload() { initPromise = load(); return initPromise; },
+    isLive: () => st.catalog === 'live',
+    error: () => st.error,
+    brands: () => st.brands,
+    brand: (id) => st.brandMap.get(id),
+    phones: () => st.phones,
+    phone: (id) => st.phoneMap.get(id),
+    phonesByBrand: (id) => st.phones.filter((p) => p.brandId === id),
+    updates: () => st.updates,
+    hasVerified: (id) => st.verified.has(id),
+    verifiedCount: () => st.verified.size,
+    catLabel: (id) => (CATS.find((c) => c.id === id) || { label: id }).label,
+
+    /* Verified settings if an admin published them, otherwise suggested starting values. */
+    configFor(phone) {
+      return st.verified.get(phone.id) || D.config(phone);
+    },
+
+    /* Functional search: accent/case/space-insensitive, multi-word, exact-model aware. */
+    search(q, opts) {
+      const o = opts || {};
+      const list = st.phones.filter((p) => (!o.brand || p.brandId === o.brand) && (!o.cat || p.category === o.cat));
+      const nq = U.norm(q);
+      if (!nq) return list.slice().sort((a, b) => a.name.localeCompare(b.name));
+      const cq = nq.replace(/ /g, '');
+      const toks = nq.split(' ');
+      return list
+        .map((p) => {
+          let s = 0;
+          if (p._nn === nq) s = 100;
+          else if (p._nn.startsWith(nq)) s = 80;
+          else if (p._c.includes(cq)) s = 60;
+          else if (toks.every((t) => p._n.includes(t))) s = 40;
+          return { p, s };
+        })
+        .filter((x) => x.s > 0)
+        .sort((a, b) => b.s - a.s || a.p.name.localeCompare(b.p.name))
+        .map((x) => x.p);
+    },
+
+    dpiLabel(c) {
+      if (c.dpi) return String(c.dpi) + (c.dpiNote ? ' — ' + c.dpiNote : '');
+      return c.dpiNote || 'Not set yet';
+    },
+
+    settingsText(phone, c) {
+      const lines = [`SNSI MAKER | ${phone.name} | ${c.status === 'verified' ? 'VERIFIED' : 'Starting values (not individually tested)'}`];
+      KEYS.forEach((k) => lines.push(`${k.label}: ${c.values[k.key]}`));
+      lines.push(`Fire Button Size: ${c.fireSize}%`);
+      lines.push(`Recommended DPI: ${c.dpi ? c.dpi : 'not set'}`);
+      return lines.join('\n');
+    }
+  };
+  S.store = store;
+})();
+
+/* ===== layout.js ===== */
+/* SNSI MAKER — shared header / footer (used by index.html and the static pages). */
+(function () {
+  'use strict';
+  const S = (window.SNSI = window.SNSI || {});
+  const U = S.util;
+  const spa = document.body.dataset.page === 'spa';
+  const home = spa ? '' : 'index.html';
+
+  const mark = (id) => `<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14"/><stop offset="1" stop-color="#14c8ff"/></linearGradient></defs><circle cx="16" cy="16" r="10" fill="none" stroke="url(#${id})" stroke-width="2.4"/><circle cx="16" cy="16" r="2.6" fill="url(#${id})"/><path d="M16 2v7M16 23v7M2 16h7M23 16h7" stroke="url(#${id})" stroke-width="2.4" stroke-linecap="round"/></svg>`;
+
+  const NAV = [
+    ['Home', `${home}#/`, 'home'],
+    ['Phones', `${home}#/phones`, 'phones'],
+    ['Sensitivity Maker', `${home}#/maker`, 'maker'],
+    ['About', `${home}#/about`, 'about'],
+    ['Contact', `${home}#/contact`, 'contact']
+  ];
+
+  const cfg = S.config || {};
+  // Only accept a well-formed UPI ID (letters/digits/._- , one "@", handle). Anything else hides the Donate buttons.
+  const UPI_RE = /^[a-zA-Z0-9._-]{2,64}@[a-zA-Z0-9]{2,32}$/;
+  const UPI = UPI_RE.test(String(cfg.DONATE_UPI || '').trim()) ? String(cfg.DONATE_UPI).trim() : '';
+  try { Object.freeze(cfg); } catch (e) { /* ignore */ }
+  const UPI_NAME = String(cfg.DONATE_NAME || 'SNSI MAKER').trim();
+  const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>';
+
+  function upiLink(amount) {
+    const enc = (v) => encodeURIComponent(v).replace(/%40/g, '@');
+    let l = `upi://pay?pa=${enc(UPI)}&pn=${enc(UPI_NAME)}&cu=INR&tn=${enc('Support ' + UPI_NAME)}`;
+    if (amount) l += `&am=${amount}`;
+    return l;
+  }
+
+  function openDonate() {
+    if (!UPI) return;
+    const old = document.querySelector('dialog.donate-dialog'); if (old) old.remove();
+    const dlg = document.createElement('dialog');
+    dlg.className = 'modal donate-dialog';
+    dlg.setAttribute('aria-labelledby', 'donate-title');
+    const qr = String(cfg.DONATE_QR || '').trim();
+    dlg.innerHTML = `<div class="modal-form">
+      <header><h2 id="donate-title">Support SNSI MAKER</h2><button type="button" class="icon-btn" data-close aria-label="Close">${U.icon('close')}</button></header>
+      <div class="modal-body donate-body">
+        <p class="muted" style="margin:0 0 1rem">Donations are optional. Pick an amount (or type your own) and pay with any UPI app.</p>
+        <div class="amount-chips" role="group" aria-label="Donation amount">
+          ${[20, 50, 100, 500].map((a) => `<button type="button" class="chip-btn" data-amt="${a}" aria-pressed="false">&#8377;${a}</button>`).join('')}
+        </div>
+        <label class="field" style="margin-top:.8rem"><span>Other amount (&#8377;)</span><input id="donate-amt" type="number" inputmode="numeric" min="1" max="100000" step="1" placeholder="e.g. 30"></label>
+        <p class="form-error" id="donate-err" role="alert" hidden>Enter a whole amount between 1 and 100000.</p>
+        <a class="btn btn-primary donate-pay" id="donate-pay" href="${upiLink()}">${HEART}<span>Pay with UPI app</span></a>
+        <p class="muted donate-hint">On a phone this opens your UPI app. If nothing opens, copy the UPI ID below and pay from your app.</p>
+        <div class="upi-box"><div><span class="muted" style="font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">UPI ID</span><code id="donate-upi">${U.esc(UPI)}</code></div>
+          <button type="button" class="btn btn-ghost" id="donate-copy">${U.icon('copy')}<span>Copy</span></button></div>
+        ${qr ? `<div class="qr-wrap"><img src="${U.esc(qr)}" width="176" height="176" alt="UPI QR code for ${U.esc(UPI)}"><p class="muted" style="margin:.5rem 0 0;font-size:.82rem">Or scan with any UPI app</p></div>` : ''}
+        <p class="muted" style="font-size:.8rem;margin:1rem 0 0"><b>Stay safe:</b> before you confirm, check that your UPI app shows exactly <b>${U.esc(UPI)}</b>. This site never asks for your UPI PIN, card or bank details and never shows a payment as &ldquo;done&rdquo;. Payments are voluntary support and are not refundable.</p>
+      </div></div>`;
+    document.body.appendChild(dlg);
+    U.findAsset('qr').then((url) => {
+      if (!url) return;
+      let w = dlg.querySelector('.qr-wrap');
+      if (!w) { w = document.createElement('div'); w.className = 'qr-wrap'; w.innerHTML = '<img width="176" height="176" alt="UPI QR code"><p class="muted" style="margin:.5rem 0 0;font-size:.82rem">Or scan with any UPI app</p>'; dlg.querySelector('.donate-body').insertBefore(w, dlg.querySelector('.donate-body > p:last-child')); }
+      w.querySelector('img').src = url;
+    });
+    const pay = dlg.querySelector('#donate-pay'), input = dlg.querySelector('#donate-amt'), err = dlg.querySelector('#donate-err');
+    const chips = [...dlg.querySelectorAll('[data-amt]')];
+    const apply = (val, fromChip) => {
+      const n = /^\d+$/.test(String(val)) ? parseInt(val, 10) : 0;
+      const ok = n >= 1 && n <= 100000;
+      err.hidden = !(String(val) !== '' && !ok);
+      pay.href = upiLink(ok ? n : 0);
+      pay.querySelector('span').textContent = ok ? `Pay \u20B9${n} with UPI app` : 'Pay with UPI app';
+      chips.forEach((c) => c.setAttribute('aria-pressed', String(ok && c.dataset.amt === String(n) && !!fromChip)));
+    };
+    chips.forEach((c) => c.addEventListener('click', () => { input.value = c.dataset.amt; apply(c.dataset.amt, true); }));
+    input.addEventListener('input', () => apply(input.value.trim(), false));
+    dlg.querySelector('#donate-copy').addEventListener('click', (e) => U.copyWithFeedback(e.currentTarget, UPI, 'UPI ID copied'));
+    dlg.addEventListener('click', (e) => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); });
+    dlg.addEventListener('close', () => dlg.remove());
+    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-donate]'); if (b) { e.preventDefault(); openDonate(); } });
+  const donateBtn = (cls) => UPI ? `<button type="button" class="${cls}" data-donate>${HEART}<span>Donate</span></button>` : '';
+
+  function header() {
+    const el = document.getElementById('site-header');
+    if (!el) return;
+    el.innerHTML = `
+      <header class="site-header">
+        <div class="container header-row">
+          <a class="logo" href="${home}#/" aria-label="SNSI MAKER home">${mark('lg1')}<span>SNSI <b>MAKER</b></span></a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">${U.icon('menu')}</button>
+          <nav class="nav" id="site-nav" aria-label="Main">
+            ${NAV.map(([label, href, key]) => `<a href="${href}" data-nav="${key}">${label}</a>`).join('')}
+          </nav>
+          ${donateBtn('header-donate')}
+        </div>
+      </header>`;
+    const btn = el.querySelector('.nav-toggle');
+    const nav = el.querySelector('.nav');
+    const setOpen = (open) => {
+      nav.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      btn.innerHTML = U.icon(open ? 'close' : 'menu');
+    };
+    btn.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+    const page = document.body.dataset.page;
+    if (page && page !== 'spa') {
+      const a = nav.querySelector(`[data-nav="${page}"]`);
+      if (a) a.setAttribute('aria-current', 'page');
+    }
+  }
+
+  const SOCIAL = [
+    ['YouTube', 'https://youtube.com/@raudygameryt', '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>'],
+    ['Instagram', 'https://www.instagram.com/zyvro16', '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>']
+  ];
+  const socialHtml = () => `<div class="social-links" aria-label="Follow us">${SOCIAL.map(([n, href, svg]) =>
+    `<a class="social-link" href="${href}" target="_blank" rel="noopener noreferrer" aria-label="${n} (opens in a new tab)">${svg}<span>${n}</span></a>`).join('')}</div>`;
+
+  function footer() {
+    const el = document.getElementById('site-footer');
+    if (!el) return;
+    el.innerHTML = `
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-grid">
+            <div>
+              <a class="logo" href="${home}#/" aria-label="SNSI MAKER home">${mark('lg2')}<span>SNSI <b>MAKER</b></span></a>
+              <p class="muted" style="margin-top:.9rem;max-width:28rem">Free Fire sensitivity settings organised by phone model. Search your device, copy the values, and fine-tune them in the custom maker.</p>
+              <p class="social-title">Follow us</p>
+              ${socialHtml()}
+              ${UPI ? `<div style="margin-top:.8rem">${donateBtn('btn btn-primary footer-donate')}</div>` : ''}
+            </div>
+            <div><h2>Explore</h2><ul>
+              <li><a href="${home}#/">Home</a></li>
+              <li><a href="${home}#/phones">Phone database</a></li>
+              <li><a href="${home}#/maker">Sensitivity maker</a></li></ul></div>
+            <div><h2>Company</h2><ul>
+              <li><a href="${home}#/about">About us</a></li>
+              <li><a href="${home}#/contact">Contact us</a></li>
+              <li><a href="${home}#/admin">Admin login</a></li></ul></div>
+            <div><h2>Legal</h2><ul>
+              <li><a href="${home}#/privacy">Privacy policy</a></li>
+              <li><a href="${home}#/terms">Terms &amp; conditions</a></li>
+              <li><a href="${home}#/disclaimer">Disclaimer</a></li></ul></div>
+          </div>
+          <p class="footer-note">&copy; ${new Date().getFullYear()} SNSI MAKER. Not affiliated with, endorsed by or sponsored by Garena or Free Fire. All trademarks belong to their respective owners.</p>
+        </div>
+      </footer>`;
+  }
+
+  /* Optional SEO: structured data once the real site URL is configured. */
+  function jsonLd() {
+    const url = (S.config && S.config.SITE_URL || '').replace(/\/+$/, '');
+    if (!url) return;
+    const link = document.createElement('link');
+    link.rel = 'canonical';
+    link.href = url + '/' + (location.pathname.split('/').pop() || '');
+    document.head.appendChild(link);
+    const s = document.createElement('script');
+    s.type = 'application/ld+json';
+    s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'SNSI MAKER', url: url + '/', description: 'Free Fire sensitivity settings for every smartphone model.' });
+    document.head.appendChild(s);
+  }
+
+  S.layout = { header, footer };
+  header(); footer(); jsonLd();
+
+  // Owner-uploaded images (same folder as index.html) are picked up automatically.
+  U.findAsset('logo').then((url) => {
+    if (!url) return;
+    document.querySelectorAll('.logo-mark').forEach((svg) => {
+      const img = new Image(); img.src = url; img.alt = ''; img.className = 'logo-mark logo-img'; svg.replaceWith(img);
+    });
+  });
+  U.findAsset('favicon').then((url) => {
+    if (!url) return;
+    let l = document.querySelector('link[rel~="icon"]');
+    if (!l) { l = document.createElement('link'); l.rel = 'icon'; document.head.appendChild(l); }
+    l.removeAttribute('type'); l.href = url;
+  });
+})();
+
+/* ===== admin.js ===== */
+/* ==========================================================================
+   SNSI MAKER — admin dashboard.
+
+   SECURITY MODEL (read this):
+   - There are NO credentials in this file or anywhere in the frontend.
+   - Sign-in uses Supabase Auth (email + password, issued as a short-lived JWT).
+   - Being signed in is NOT enough. Every write is checked by Postgres Row Level
+     Security through public.is_admin(), i.e. your user id must exist in the
+     `admins` table (see supabase/schema.sql). Hiding this page changes nothing;
+     the database refuses writes from anyone else.
+   ========================================================================== */
+(function () {
+  'use strict';
+  const S = window.SNSI, U = S.util, store = S.store;
+  const esc = U.esc, icon = U.icon;
+  const KEYS = store.KEYS, CATS = store.CATS;
+  const TABS = [['phones', 'Phones'], ['sensitivity', 'Sensitivity'], ['brands', 'Brands'], ['updates', 'Updates'], ['messages', 'Messages']];
+
+  let root = null, sb = null, user = null, tab = 'phones';
+  const data = { brands: [], phones: [], configs: new Map(), updates: [], messages: [] };
+  const filters = { q: '', brand: '' };
+  let fails = 0, lockUntil = 0;
+
+  const must = (res) => { if (res.error) throw res.error; return res.data; };
+  const errMsg = (e) => {
+    const m = (e && e.message) || String(e);
+    if (/duplicate key/i.test(m)) return 'That ID already exists — choose a different name.';
+    if (/foreign key/i.test(m)) return 'This item is still used by other records. Remove those first.';
+    if (/row-level security|permission denied/i.test(m)) return 'Not allowed. Your session may have expired — please sign in again.';
+    if (/jwt/i.test(m)) return 'Session expired. Please sign in again.';
+    if (/invalid login|invalid credentials/i.test(m)) return 'Incorrect email or password.';
+    if (/check constraint|violates/i.test(m)) return 'One of the values is outside the allowed range. Please check the fields.';
+    // Never show raw database/library errors on screen: keep a short reference, details only in the console.
+    const ref = Math.random().toString(36).slice(2, 8).toUpperCase();
+    try { console.warn('[SNSI admin error ' + ref + ']', m); } catch (_) { /* ignore */ }
+    return 'Something went wrong. Please try again. (Ref ' + ref + ')';
+  };
+  const int = (v) => Number.parseInt(v, 10);
+
+  /* ------------------------------------------------------------ form helpers */
+  const fText = (label, name, val, attrs) => `<label class="field"><span>${label}</span><input name="${name}" value="${esc(val == null ? '' : val)}" ${attrs || ''}></label>`;
+  const fNum = (label, name, val, min, max, req) => `<label class="field"><span>${label}</span><input name="${name}" type="number" inputmode="numeric" min="${min}" max="${max}" step="1" value="${esc(val == null ? '' : val)}" ${req ? 'required' : ''}></label>`;
+  const fArea = (label, name, val, attrs) => `<label class="field"><span>${label}</span><textarea name="${name}" ${attrs || ''}>${esc(val == null ? '' : val)}</textarea></label>`;
+  const fSelect = (label, name, opts, val, attrs) => `<label class="field"><span>${label}</span><select name="${name}" ${attrs || ''}>${opts.map(([v, l]) => `<option value="${esc(v)}" ${String(v) === String(val) ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`;
+  const fCheck = (label, name, on) => `<label class="field-check"><input type="checkbox" name="${name}" ${on ? 'checked' : ''}><span>${label}</span></label>`;
+
+  function modal({ title, html, submitLabel, onSubmit }) {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'modal';
+    dlg.setAttribute('aria-label', title);
+    dlg.innerHTML = `<form class="modal-form">
+      <header><h2>${esc(title)}</h2><button type="button" class="icon-btn" data-close aria-label="Close">${icon('close')}</button></header>
+      <div class="modal-body">${html}</div>
+      <p class="form-error" role="alert" hidden></p>
+      <footer><button type="button" class="btn btn-ghost" data-close>Cancel</button><button type="submit" class="btn btn-primary">${esc(submitLabel || 'Save')}</button></footer></form>`;
+    document.body.appendChild(dlg);
+    const form = dlg.querySelector('form'), errEl = dlg.querySelector('.form-error'), submit = dlg.querySelector('[type=submit]');
+    dlg.addEventListener('click', (e) => { if (e.target.closest('[data-close]')) dlg.close(); });
+    dlg.addEventListener('close', () => dlg.remove());
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errEl.hidden = true; submit.disabled = true;
+      try { await onSubmit(new FormData(form)); dlg.close(); }
+      catch (err) { errEl.textContent = errMsg(err); errEl.hidden = false; }
+      finally { submit.disabled = false; }
+    });
+    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+    const first = dlg.querySelector('input:not([type=checkbox]),select,textarea'); if (first) first.focus();
+    return dlg;
+  }
+
+  function confirmBox(message, label) {
+    return new Promise((resolve) => {
+      let done = false;
+      const dlg = modal({ title: 'Please confirm', html: `<p>${esc(message)}</p>`, submitLabel: label || 'Confirm', onSubmit: async () => { done = true; } });
+      dlg.addEventListener('close', () => resolve(done));
+    });
+  }
+
+  /* ----------------------------------------------------------------- data io */
+  async function refreshAll() {
+    const [b, p, c, u, m] = await Promise.all([
+      sb.from('brands').select('*').order('sort_order').order('name'),
+      sb.from('phones').select('*').order('name'),
+      sb.from('sensitivity_configs').select('*'),
+      sb.from('updates').select('*').order('created_at', { ascending: false }),
+      sb.from('contact_messages').select('*').order('created_at', { ascending: false }).limit(100)
+    ]);
+    data.brands = must(b); data.phones = must(p); data.updates = must(u); data.messages = must(m);
+    data.configs = new Map(must(c).map((r) => [r.phone_id, r]));
+  }
+  async function after(msg) {
+    await refreshAll();
+    store.reload();
+    pane();
+    U.toast(msg);
+  }
+  const brandName = (id) => { const b = data.brands.find((x) => x.id === id); return b ? b.name : id; };
+
+  /* --------------------------------------------------------------- top views */
+  function skeleton() { root.innerHTML = '<div class="container"><div class="skeleton"></div></div>'; }
+
+  function setupView() {
+    root.innerHTML = `<div class="container page-wrap"><div class="page-head"><p class="eyebrow">Admin</p><h1>Connect your database</h1></div>
+      <div class="panel prose"><p>The admin dashboard needs a Supabase project for secure sign-in and storage. Until then, the site runs with the built-in phone list and nothing can be edited. Setup takes about 10 minutes and works from a phone browser:</p>
+        <ol class="setup-steps">
+          <li>Create a free project at <code>supabase.com</code>.</li>
+          <li>Open <b>SQL Editor</b>, paste the whole file <code>supabase/schema.sql</code> and run it. This creates the tables and the security rules.</li>
+          <li>Open <b>Authentication → Users</b> and add your admin user (email + a strong password). Then open <b>Authentication → Sign In / Providers</b> and turn <b>off</b> “Allow new users to sign up”.</li>
+          <li>In the SQL Editor run: <code>insert into public.admins (user_id) select id from auth.users where email = 'YOUR_EMAIL';</code></li>
+          <li>Open <b>Project Settings → API</b>, copy the <b>Project URL</b> and the <b>anon public</b> key into the <code>SNSI.config</code> block at the top of the script in <code>index.html</code>. Never use the service_role key.</li>
+          <li>Re-deploy the site, open this page and sign in.</li></ol>
+        <p class="muted">Full walkthrough: README.md.</p></div></div>`;
+  }
+
+  function failureView(msg) {
+    root.innerHTML = `<div class="container page-wrap"><div class="notice notice-err" style="margin-top:2rem">${icon('info')}<div>${esc(msg)}</div></div></div>`;
+  }
+
+  function loginView() {
+    root.innerHTML = `<div class="container"><section class="panel login-card" aria-labelledby="lg-h">
+      <p class="eyebrow">Admin access</p><h1 id="lg-h" style="font:800 1.4rem var(--font-display);margin-bottom:1.2rem">Sign in</h1>
+      <form id="login">
+        ${fText('Email', 'email', '', 'type="email" required autocomplete="username" inputmode="email"')}
+        ${fText('Password', 'password', '', 'type="password" required autocomplete="current-password"')}
+        <p class="form-error" role="alert" hidden style="margin:0 0 1rem"></p>
+        <button class="btn btn-primary" type="submit" style="width:100%">Sign in</button></form>
+      <p class="muted" style="margin:1rem 0 0;font-size:.85rem">Only accounts listed in the database <code>admins</code> table can make changes.</p></section></div>`;
+    const form = root.querySelector('#login'), err = form.querySelector('.form-error'), btn = form.querySelector('button');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      err.hidden = true;
+      if (Date.now() < lockUntil) { err.textContent = 'Too many attempts. Wait a few seconds and try again.'; err.hidden = false; return; }
+      btn.disabled = true;
+      const fd = new FormData(form);
+      const { error } = await sb.auth.signInWithPassword({ email: String(fd.get('email')).trim(), password: String(fd.get('password')) });
+      btn.disabled = false;
+      if (error) {
+        fails++; if (fails >= 5) { lockUntil = Date.now() + 30000; fails = 0; }
+        err.textContent = 'Invalid email or password.'; err.hidden = false; return;
+      }
+      fails = 0;
+      render(root);
+    });
+  }
+
+  function deniedView() {
+    root.innerHTML = `<div class="container"><section class="panel login-card"><p class="eyebrow">Access denied</p>
+      <p>You are signed in as <b>${esc(user.email)}</b>, but this account is not an administrator.</p>
+      <button class="btn btn-ghost" type="button" id="so">Sign out</button></section></div>`;
+    root.querySelector('#so').addEventListener('click', signOut);
+  }
+
+  /* Auto sign-out after 20 minutes without activity (protects a phone left unlocked / a shared device). */
+  const IDLE_MS = 20 * 60 * 1000;
+  let idleTimer = null, idleBound = false;
+  function armIdle() {
+    clearTimeout(idleTimer);
+    if (!user) return;
+    idleTimer = setTimeout(async () => { await signOut(); U.toast('Signed out after 20 minutes of inactivity.'); }, IDLE_MS);
+    if (!idleBound) {
+      idleBound = true;
+      ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach((ev) => document.addEventListener(ev, () => { if (user) armIdle(); }, { passive: true }));
+    }
+  }
+  async function signOut() { clearTimeout(idleTimer); try { await sb.auth.signOut(); } catch (e) { /* ignore */ } user = null; render(root); }
+
+  /* --------------------------------------------------------------- dashboard */
+  function dashboard() {
+    root.innerHTML = `<section class="container admin" id="adm">
+      <div class="admin-head"><div><p class="eyebrow">Admin</p><h1>Dashboard</h1><p class="muted" style="margin:0">Signed in as ${esc(user.email)}</p></div>
+        <button class="btn btn-ghost" type="button" data-act="signout">Sign out</button></div>
+      <div class="tabs" role="tablist" aria-label="Admin sections">${TABS.map(([id, l]) => `<button class="tab" role="tab" type="button" data-act="tab" data-id="${id}" aria-selected="${id === tab}">${l}</button>`).join('')}</div>
+      <div id="adm-pane" role="tabpanel"></div></section>`;
+    const adm = root.querySelector('#adm');
+    adm.addEventListener('click', onClick);
+    adm.addEventListener('input', onInput);
+    adm.addEventListener('change', onInput);
+    pane();
+  }
+
+  function filteredPhones() {
+    const q = U.norm(filters.q);
+    return data.phones.filter((p) => (!filters.brand || p.brand_id === filters.brand) && (!q || U.norm(p.name).includes(q))).slice(0, 300);
+  }
+
+  function pane() {
+    const el = root.querySelector('#adm-pane'); if (!el) return;
+    root.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', String(t.dataset.id === tab)));
+    if (tab === 'phones' || tab === 'sensitivity') {
+      el.innerHTML = `<div class="admin-toolbar">
+          <div class="toolbar-search">${icon('search')}<label class="sr-only" for="ad-q">Search phones</label><input id="ad-q" type="search" placeholder="Search phones…" value="${esc(filters.q)}" style="width:100%;min-height:46px;padding:.6rem .85rem .6rem 2.6rem;background:#070c12;border:1px solid var(--line);border-radius:10px"></div>
+          <div><label class="sr-only" for="ad-brand">Brand</label><select id="ad-brand" style="width:100%;min-height:46px;padding:.6rem .85rem;background:#070c12;border:1px solid var(--line);border-radius:10px"><option value="">All brands</option>${data.brands.map((b) => `<option value="${esc(b.id)}" ${filters.brand === b.id ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>
+          ${tab === 'phones' ? `<div class="btns"><button class="btn btn-primary" type="button" data-act="add-phone">${icon('plus')} Add phone</button><button class="btn btn-ghost" type="button" data-act="import-demo">Import sample catalogue</button></div>` : '<p class="muted" style="margin:0;grid-column:1/-1">Set tested values per phone. Only <b>Verified</b> entries are shown to visitors; everything else shows starting values.</p>'}
+        </div><p class="result-count" id="ad-count"></p><div class="admin-list" id="ad-list"></div>`;
+      paintList();
+    } else if (tab === 'brands') {
+      el.innerHTML = `<div class="admin-toolbar"><div class="btns"><button class="btn btn-primary" type="button" data-act="add-brand">${icon('plus')} Add brand</button></div></div>
+        <div class="admin-list">${data.brands.map((b) => `<div class="admin-row"><div class="ar-main"><strong>${esc(b.name)}</strong><span>ID: ${esc(b.id)} · order ${b.sort_order} · ${data.phones.filter((p) => p.brand_id === b.id).length} phones</span></div>
+          <div class="ar-tags">${b.active ? '<span class="badge badge-ok">Active</span>' : '<span class="badge badge-off">Hidden</span>'}</div>
+          <div class="ar-actions"><button class="btn btn-ghost btn-sm" type="button" data-act="edit-brand" data-id="${esc(b.id)}">${icon('edit')} Edit</button><button class="btn btn-danger btn-sm" type="button" data-act="del-brand" data-id="${esc(b.id)}">${icon('trash')} Delete</button></div></div>`).join('') || '<div class="empty-state">No brands yet. Add one or import the sample catalogue from the Phones tab.</div>'}</div>`;
+    } else if (tab === 'updates') {
+      el.innerHTML = `<div class="admin-toolbar"><div class="btns"><button class="btn btn-primary" type="button" data-act="add-update">${icon('plus')} Publish update</button></div></div>
+        <div class="admin-list">${data.updates.map((u) => `<div class="admin-row"><div class="ar-main"><strong>${esc(u.title)}</strong><span>${esc(U.fmtDate(u.created_at))}${u.phone_id ? ' · ' + esc((data.phones.find((p) => p.id === u.phone_id) || {}).name || u.phone_id) : ''}</span></div>
+          <div class="ar-tags">${u.published ? '<span class="badge badge-ok">Published</span>' : '<span class="badge badge-off">Draft</span>'}</div>
+          <div class="ar-actions"><button class="btn btn-ghost btn-sm" type="button" data-act="edit-update" data-id="${esc(u.id)}">${icon('edit')} Edit</button><button class="btn btn-danger btn-sm" type="button" data-act="del-update" data-id="${esc(u.id)}">${icon('trash')} Delete</button></div></div>`).join('') || '<div class="empty-state">No updates yet. Publish your first one.</div>'}</div>`;
+    } else {
+      el.innerHTML = `<div class="admin-list">${data.messages.map((m) => `<div class="admin-row"><div class="ar-main"><strong>${esc(m.name)} <span class="muted">· ${esc(m.email)}</span></strong><span style="white-space:pre-wrap;display:block;color:#c3d0de;margin:.3rem 0">${esc(m.message)}</span><span>${esc(U.fmtDate(m.created_at))}</span></div>
+        <div class="ar-actions"><a class="btn btn-ghost btn-sm" href="mailto:${esc(m.email)}">Reply</a><button class="btn btn-danger btn-sm" type="button" data-act="del-msg" data-id="${esc(m.id)}">${icon('trash')} Delete</button></div></div>`).join('') || '<div class="empty-state">No messages yet.</div>'}</div>`;
+    }
+  }
+
+  function paintList() {
+    const list = root.querySelector('#ad-list'), count = root.querySelector('#ad-count'); if (!list) return;
+    const rows = filteredPhones();
+    count.textContent = `${rows.length} phones${data.phones.length > rows.length && !filters.q && !filters.brand ? ' shown' : ''}`;
+    if (!rows.length) { list.innerHTML = '<div class="empty-state"><h3>No phones</h3><p>Add a phone, or import the sample catalogue to start from the sample list.</p></div>'; return; }
+    list.innerHTML = rows.map((p) => {
+      const c = data.configs.get(p.id);
+      if (tab === 'phones') {
+        return `<div class="admin-row"><div class="ar-main"><strong>${esc(p.name)}</strong><span>${esc(brandName(p.brand_id))} · ${esc(store.catLabel(p.category))}</span></div>
+          <div class="ar-tags">${p.featured ? '<span class="badge badge-cat">Featured</span>' : ''}${p.published ? '<span class="badge badge-ok">Published</span>' : '<span class="badge badge-off">Hidden</span>'}</div>
+          <div class="ar-actions"><button class="btn btn-ghost btn-sm" type="button" data-act="edit-phone" data-id="${esc(p.id)}">${icon('edit')} Edit</button><button class="btn btn-danger btn-sm" type="button" data-act="del-phone" data-id="${esc(p.id)}">${icon('trash')} Delete</button></div></div>`;
+      }
+      const tag = !c ? '<span class="badge badge-off">No values</span>' : c.status === 'verified' ? '<span class="badge badge-ok">Verified</span>' : '<span class="badge badge-demo">Draft</span>';
+      return `<div class="admin-row"><div class="ar-main"><strong>${esc(p.name)}</strong><span>${c ? 'Updated ' + esc(U.fmtDate(c.updated_at)) : 'Visitors see starting values'}</span></div>
+        <div class="ar-tags">${tag}</div>
+        <div class="ar-actions"><button class="btn btn-ghost btn-sm" type="button" data-act="edit-cfg" data-id="${esc(p.id)}">${icon('edit')} ${c ? 'Edit values' : 'Add values'}</button>${c ? `<button class="btn btn-danger btn-sm" type="button" data-act="del-cfg" data-id="${esc(p.id)}">${icon('trash')}<span class="sr-only">Remove values</span></button>` : ''}</div></div>`;
+    }).join('');
+  }
+
+  function onInput(e) {
+    if (e.target.id === 'ad-q') { filters.q = e.target.value; paintList(); }
+    else if (e.target.id === 'ad-brand') { filters.brand = e.target.value; paintList(); }
+  }
+
+  async function onClick(e) {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    const act = b.dataset.act, id = b.dataset.id;
+    try {
+      switch (act) {
+        case 'signout': return signOut();
+        case 'tab': tab = id; return pane();
+        case 'add-phone': return phoneForm();
+        case 'edit-phone': return phoneForm(data.phones.find((p) => p.id === id));
+        case 'del-phone': {
+          const p = data.phones.find((x) => x.id === id);
+          if (!(await confirmBox(`Delete “${p.name}” and its sensitivity values? This cannot be undone.`, 'Delete'))) return;
+          must(await sb.from('phones').delete().eq('id', id)); return after('Phone deleted');
+        }
+        case 'edit-cfg': return cfgForm(data.phones.find((p) => p.id === id));
+        case 'del-cfg': {
+          if (!(await confirmBox('Remove the tested values for this phone? Visitors will see starting values again.', 'Remove'))) return;
+          must(await sb.from('sensitivity_configs').delete().eq('phone_id', id)); return after('Values removed');
+        }
+        case 'add-brand': return brandForm();
+        case 'edit-brand': return brandForm(data.brands.find((x) => x.id === id));
+        case 'del-brand': {
+          const br = data.brands.find((x) => x.id === id);
+          if (!(await confirmBox(`Delete brand “${br.name}”? Brands that still have phones cannot be deleted.`, 'Delete'))) return;
+          must(await sb.from('brands').delete().eq('id', id)); return after('Brand deleted');
+        }
+        case 'add-update': return updateForm();
+        case 'edit-update': return updateForm(data.updates.find((x) => x.id === id));
+        case 'del-update': {
+          if (!(await confirmBox('Delete this update?', 'Delete'))) return;
+          must(await sb.from('updates').delete().eq('id', id)); return after('Update deleted');
+        }
+        case 'del-msg': {
+          if (!(await confirmBox('Delete this message?', 'Delete'))) return;
+          must(await sb.from('contact_messages').delete().eq('id', id)); return after('Message deleted');
+        }
+        case 'import-demo': return importDemo();
+      }
+    } catch (err) { U.toast(errMsg(err), 'err'); }
+  }
+
+  /* ------------------------------------------------------------------- forms */
+  function phoneForm(p) {
+    if (!data.brands.length) { U.toast('Add a brand first (Brands tab) or import the sample catalogue.', 'err'); return; }
+    const isNew = !p;
+    modal({
+      title: isNew ? 'Add phone' : 'Edit phone',
+      html: `${fText('Phone name', 'name', p && p.name, 'required maxlength="80" placeholder="e.g. Samsung Galaxy S24 Ultra"')}
+        ${fSelect('Brand', 'brand_id', data.brands.map((b) => [b.id, b.name]), p ? p.brand_id : filters.brand || data.brands[0].id, 'required')}
+        ${fSelect('Category', 'category', CATS.map((c) => [c.id, c.label]), p ? p.category : 'mid-range', 'required')}
+        ${fCheck('Featured on the home page', 'featured', p ? p.featured : false)}
+        ${fCheck('Published (visible to visitors)', 'published', p ? p.published : true)}
+        <p class="muted" style="margin:0">${isNew ? 'The page address is created from the name.' : 'ID: <code>' + esc(p.id) + '</code> (cannot be changed)'}</p>`,
+      onSubmit: async (fd) => {
+        const name = String(fd.get('name')).trim();
+        const row = { name, brand_id: fd.get('brand_id'), category: fd.get('category'), featured: fd.get('featured') === 'on', published: fd.get('published') === 'on' };
+        if (isNew) {
+          row.id = U.slug(name);
+          if (!row.id) throw new Error('Please use letters or numbers in the name.');
+          must(await sb.from('phones').insert(row));
+        } else must(await sb.from('phones').update(row).eq('id', p.id));
+        await after(isNew ? 'Phone added' : 'Phone updated');
+      }
+    });
+  }
+
+  function cfgForm(p) {
+    const c = data.configs.get(p.id);
+    modal({
+      title: 'Settings — ' + p.name,
+      html: `<div class="notice notice-demo">${icon('info')}<div>Mark a phone <b>Verified</b> only after you have tested these values on that device. Drafts stay hidden from visitors.</div></div>
+        <div class="num-grid">${KEYS.map((k) => fNum(k.label, k.col, c ? c[k.col] : '', 0, 100, true)).join('')}</div>
+        <div class="num-grid">${fNum('Fire button size (%)', 'fire_button_size', c ? c.fire_button_size : 50, 20, 100, true)}${fNum('Recommended DPI', 'recommended_dpi', c && c.recommended_dpi ? c.recommended_dpi : '', 100, 1000, false)}</div>
+        ${fText('DPI note (optional)', 'dpi_note', c && c.dpi_note, 'maxlength="160"')}
+        ${fText('Tested by', 'tested_by', c && c.tested_by, 'maxlength="80"')}
+        ${fArea('Notes (optional)', 'notes', c && c.notes, 'maxlength="400"')}
+        ${fSelect('Status', 'status', [['draft', 'Draft — hidden'], ['verified', 'Verified — public']], c ? c.status : 'draft')}`,
+      onSubmit: async (fd) => {
+        const row = { phone_id: p.id };
+        KEYS.forEach((k) => { const v = int(fd.get(k.col)); if (!(v >= 0 && v <= 100)) throw new Error(k.label + ' must be 0–100.'); row[k.col] = v; });
+        const fs = int(fd.get('fire_button_size')); if (!(fs >= 20 && fs <= 100)) throw new Error('Fire button size must be 20–100.');
+        row.fire_button_size = fs;
+        const dpi = fd.get('recommended_dpi'); row.recommended_dpi = dpi ? int(dpi) : null;
+        if (row.recommended_dpi != null && !(row.recommended_dpi >= 100 && row.recommended_dpi <= 1000)) throw new Error('DPI must be 100–1000.');
+        row.dpi_note = String(fd.get('dpi_note') || '').trim() || null;
+        row.tested_by = String(fd.get('tested_by') || '').trim() || null;
+        row.notes = String(fd.get('notes') || '').trim() || null;
+        row.status = fd.get('status') === 'verified' ? 'verified' : 'draft';
+        must(await sb.from('sensitivity_configs').upsert(row, { onConflict: 'phone_id' }));
+        await after('Settings saved');
+      }
+    });
+  }
+
+  function brandForm(b) {
+    const isNew = !b;
+    modal({
+      title: isNew ? 'Add brand' : 'Edit brand',
+      html: `${fText('Brand name', 'name', b && b.name, 'required maxlength="40"')}
+        ${fNum('Display order', 'sort_order', b ? b.sort_order : data.brands.length + 1, 0, 999, true)}
+        ${fCheck('Active (visible to visitors)', 'active', b ? b.active : true)}
+        <p class="muted" style="margin:0">${isNew ? 'The brand ID is created from the name.' : 'ID: <code>' + esc(b.id) + '</code>'}</p>`,
+      onSubmit: async (fd) => {
+        const name = String(fd.get('name')).trim();
+        const row = { name, sort_order: int(fd.get('sort_order')) || 0, active: fd.get('active') === 'on' };
+        if (isNew) { row.id = U.slug(name); if (!row.id) throw new Error('Please use letters or numbers in the name.'); must(await sb.from('brands').insert(row)); }
+        else must(await sb.from('brands').update(row).eq('id', b.id));
+        await after(isNew ? 'Brand added' : 'Brand updated');
+      }
+    });
+  }
+
+  function updateForm(u) {
+    const isNew = !u;
+    modal({
+      title: isNew ? 'Publish update' : 'Edit update',
+      html: `${fText('Title', 'title', u && u.title, 'required maxlength="120"')}
+        ${fArea('Details (optional)', 'body', u && u.body, 'maxlength="600"')}
+        ${fSelect('Related phone (optional)', 'phone_id', [['', '— None —']].concat(data.phones.map((p) => [p.id, p.name])), u ? u.phone_id || '' : '')}
+        ${fCheck('Published', 'published', u ? u.published : true)}`,
+      submitLabel: isNew ? 'Publish' : 'Save',
+      onSubmit: async (fd) => {
+        const row = { title: String(fd.get('title')).trim(), body: String(fd.get('body') || '').trim() || null, phone_id: fd.get('phone_id') || null, published: fd.get('published') === 'on' };
+        if (isNew) must(await sb.from('updates').insert(row)); else must(await sb.from('updates').update(row).eq('id', u.id));
+        await after(isNew ? 'Update saved' : 'Update changed');
+      }
+    });
+  }
+
+  async function importDemo() {
+    const D = S.demo;
+    if (!(await confirmBox(`Import ${D.brands.length} brands and ${D.phones.length} sample phones? Existing items are kept. Phones keep showing starting values until you add tested settings.`, 'Import'))) return;
+    must(await sb.from('brands').upsert(D.brands.map((b) => ({ id: b.id, name: b.name, sort_order: b.sort, active: true })), { onConflict: 'id', ignoreDuplicates: true }));
+    must(await sb.from('phones').upsert(D.phones.map((p) => ({ id: p.id, brand_id: p.brandId, name: p.name, category: p.category, featured: p.featured, published: true })), { onConflict: 'id', ignoreDuplicates: true }));
+    await after('Sample catalogue imported');
+  }
+
+  /* ------------------------------------------------------------------ entry */
+  async function render(el) {
+    root = el;
+    if (!store.configured) return setupView();
+    skeleton();
+    try { sb = await store.client(); } catch (e) { return failureView('Could not connect to the database. Check your internet connection and try again.'); }
+    try {
+      const { data: s } = await sb.auth.getSession();
+      user = s.session ? s.session.user : null;
+      if (!user) return loginView();
+      const { data: adm, error } = await sb.from('admins').select('user_id').eq('user_id', user.id).maybeSingle();
+      if (error || !adm) return deniedView();
+      await refreshAll();
+      dashboard();
+      armIdle();
+    } catch (e) { failureView(errMsg(e)); }
+  }
+
+  S.admin = { render };
+})();
+
+/* ===== pages.js ===== */
+/* Generated from the former about/contact/privacy/terms/disclaimer pages: they are now routes (#/about ...) so the whole site works from a single index.html. */
+(function(){'use strict';
+  var S=(window.SNSI=window.SNSI||{});
+  S.pages={
+ "about": {
+  "title": "About Us",
+  "desc": "SNSI MAKER is a Free Fire sensitivity settings database organised by smartphone model, with a custom sensitivity maker.",
+  "html": "<div class=\"container page-wrap\">\n    <div class=\"page-head\"><p class=\"eyebrow\">Company</p><h1>About SNSI MAKER</h1></div>\n    <article class=\"panel prose\">\n      <h2>What we do</h2>\n      <p>SNSI MAKER is a Free Fire sensitivity settings platform. Pick your smartphone, see the six sensitivity categories — General, Red Dot, 2X Scope, 4X Scope, Sniper Scope and Free Look — plus DPI and fire button size suggestions, and copy everything with one tap.</p>\n      <h2>Verified settings</h2>\n      <p>A green <b>VERIFIED</b> badge means an administrator tested and published those values. Phones without the badge show suggested starting values that have not been individually tested yet &mdash; use them as a base and fine-tune in the custom maker.</p>\n      <h2>Custom sensitivity maker</h2>\n      <p>Want to start from a phone and tweak it? The custom maker lets you adjust every value, preview the shape of your setup, reset, copy and share it.</p>\n      <h2>Independent project</h2>\n      <p>SNSI MAKER is an independent fan-made tool. It is not affiliated with, endorsed by or sponsored by Garena or Free Fire. See the <a href=\"#/disclaimer\">disclaimer</a> for details.</p>\n      <h2>Get in touch</h2>\n      <p>Found a mistake, want your phone added, or have tested settings to share? Use the <a href=\"#/contact\">contact page</a>.</p>\n    </article>\n  </div>"
+ },
+ "contact": {
+  "title": "Contact Us",
+  "desc": "Contact SNSI MAKER to request a phone model, report a mistake or share tested Free Fire sensitivity settings.",
+  "html": "<div class=\"container page-wrap\">\n    <div class=\"page-head\"><p class=\"eyebrow\">Company</p><h1>Contact us</h1>\n      <p class=\"muted\" style=\"margin-top:.6rem\">Request a phone model, report a wrong value, or share settings you have tested.</p></div>\n    <div class=\"contact-grid\">\n      <section class=\"panel\" aria-labelledby=\"cf-h\">\n        <h2 id=\"cf-h\" class=\"sr-only\">Contact form</h2>\n        <form id=\"contact-form\" novalidate>\n          <label class=\"field\"><span>Your name</span><input name=\"name\" type=\"text\" required minlength=\"2\" maxlength=\"80\" autocomplete=\"name\"></label>\n          <label class=\"field\"><span>Email address</span><input name=\"email\" type=\"email\" required maxlength=\"120\" autocomplete=\"email\" inputmode=\"email\"></label>\n          <label class=\"field\"><span>Message</span><textarea name=\"message\" required minlength=\"10\" maxlength=\"1000\" placeholder=\"Phone model, what you need, or what is wrong…\"></textarea><small>10–1000 characters.</small></label>\n          <div class=\"hp\" aria-hidden=\"true\"><label>Leave this empty<input name=\"website\" type=\"text\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\n          <div id=\"contact-status\" class=\"notice\" role=\"status\" hidden></div>\n          <button class=\"btn btn-primary\" type=\"submit\">Send message</button>\n        </form>\n      </section>\n      <aside class=\"panel prose\">\n        <h2>Direct contact</h2>\n        <p id=\"contact-direct\" class=\"muted\">Loading…</p>\n        <h2>Before you write</h2>\n        <p>Sensitivity feel differs by player. If a value does not suit you, try the <a href=\"#/maker\">custom maker</a> first.</p>\n      </aside>\n    </div>\n  </div>"
+ },
+ "privacy": {
+  "title": "Privacy Policy",
+  "desc": "How SNSI MAKER handles data: what is stored on your device, what the contact form collects, and which third-party services are used.",
+  "html": "<div class=\"container page-wrap\">\n    <div class=\"page-head\"><p class=\"eyebrow\">Legal</p><h1>Privacy Policy</h1><p class=\"muted\">Last updated: December 6, 2026</p></div>\n    <article class=\"panel prose\">\n      <h2>Summary</h2>\n      <p>Visitors do not need an account. We do not sell personal data. This page explains the little data the site handles.</p>\n      <h2>Stored on your device</h2>\n      <ul>\n        <li>The custom sensitivity maker saves your current slider values in your browser's local storage so they are still there next time. You can clear them with the Reset button or by clearing site data.</li>\n        <li>If you sign in as an administrator, an authentication session is kept in your browser by the sign-in service.</li>\n      </ul>\n      <h2>Information you send us</h2>\n      <p>If you use the contact form, we store the name, email address and message you submit so we can read and answer it. If the form is configured to open your email app instead, your message goes through your own email provider. Please do not include sensitive personal information.</p>\n      <h2>Third-party services</h2>\n      <ul>\n        <li><b>Hosting provider</b> — serves the website and may keep standard server logs (such as IP address and browser type) for security and reliability.</li>\n        <li><b>Supabase</b> — provides the database and administrator sign-in when enabled. Public visitors only read published data; contact messages are written to a private table.</li>\n        <li><b>Google Fonts</b> — delivers the site's fonts; your browser contacts Google to download them.</li>\n        <li><b>jsDelivr</b> — a public CDN used to load the Supabase client library when the database is enabled.</li>\n      </ul>\n      <p>At the time of writing the site does not use advertising or analytics cookies. If that changes, this policy will be updated before they are enabled.</p>\n      <h2>Your choices</h2>\n      <p>You can clear your browser's site data at any time. To ask for a message you sent to be deleted, contact us through the <a href=\"#/contact\">contact page</a>.</p>\n      <h2>Children</h2>\n      <p>The site is a general gaming utility and does not knowingly collect personal information from children. If you believe a child has sent us personal information, please contact us and we will delete it.</p>\n      <h2>Changes</h2>\n      <p>We may update this policy from time to time. The date at the top shows the latest revision.</p>\n    </article>\n  </div>"
+ },
+ "terms": {
+  "title": "Terms and Conditions",
+  "desc": "The terms for using SNSI MAKER, a Free Fire sensitivity settings website.",
+  "html": "<div class=\"container page-wrap\">\n    <div class=\"page-head\"><p class=\"eyebrow\">Legal</p><h1>Terms &amp; Conditions</h1><p class=\"muted\">Last updated: December 6, 2026</p></div>\n    <article class=\"panel prose\">\n      <h2>1. Acceptance</h2>\n      <p>By using SNSI MAKER you agree to these terms. If you do not agree, please do not use the site.</p>\n      <h2>2. What the site provides</h2>\n      <p>SNSI MAKER shows suggested Free Fire sensitivity values by phone model and offers a custom sensitivity maker. Values marked <b>VERIFIED</b> were entered by an administrator after testing; all other values are untested starting points. Everything is only a suggestion.</p>\n      <h2>3. No guarantee</h2>\n      <p>Game feel depends on the game version, device condition, refresh rate, network, and your own play style. We do not guarantee any gameplay result, rank improvement or performance gain.</p>\n      <h2>4. Acceptable use</h2>\n      <ul>\n        <li>Do not attempt to break, overload or gain unauthorised access to the site or its database.</li>\n        <li>Do not submit unlawful, abusive or misleading content through the contact form.</li>\n        <li>Do not copy the site wholesale and present it as your own.</li>\n      </ul>\n      <h2>5. Intellectual property</h2>\n      <p>The SNSI MAKER name, design and code belong to the site owner. Free Fire and Garena are trademarks of their respective owners and are used only to describe compatibility. We are not affiliated with them.</p>\n      <h2>6. Administrators</h2>\n      <p>Administrator areas are restricted to authorised accounts. Misuse of administrator access is prohibited.</p>\n      <h2>7. Limitation of liability</h2>\n      <p>The site is provided “as is”. To the maximum extent permitted by law, we are not liable for any loss or damage arising from the use of the site or from relying on the information shown.</p>\n      <h2>8. Changes</h2>\n      <p>We may change these terms or the site at any time. Continued use after a change means you accept the updated terms.</p>\n      <h2>9. Contact</h2>\n      <p>Questions? Use the <a href=\"#/contact\">contact page</a>.</p>\n    </article>\n  </div>"
+ },
+ "disclaimer": {
+  "title": "Disclaimer",
+  "desc": "SNSI MAKER is not affiliated with Garena or Free Fire. Sensitivity values are suggestions and values without a Verified badge are untested starting points.",
+  "html": "<div class=\"container page-wrap\">\n    <div class=\"page-head\"><p class=\"eyebrow\">Legal</p><h1>Disclaimer</h1><p class=\"muted\">Last updated: December 6, 2026</p></div>\n    <article class=\"panel prose\">\n      <h2>Not affiliated with Garena</h2>\n      <p>SNSI MAKER is an independent project. It is not affiliated with, endorsed by, sponsored by or approved by Garena or the Free Fire game. “Free Fire” and “Garena” are trademarks of their respective owners.</p>\n      <h2>Starting values are not tested</h2>\n      <p>Phones without a <b>VERIFIED</b> badge show suggested starting values. They were <b>not individually tested</b> on the named device and are not a guarantee of any result. Phone names are used only to identify devices.</p>\n      <h2>Verified values are still suggestions</h2>\n      <p>Values labelled <b>VERIFIED</b> were entered by an administrator after testing. Results differ between players and devices, so treat them as a starting point and adjust to your own comfort.</p>\n      <h2>Device settings</h2>\n      <p>Changing your phone's DPI or developer options can affect other apps. Do it at your own risk and note the original value first. Where we mention DPI or fire button size, these are suggestions only.</p>\n      <h2>Accuracy</h2>\n      <p>We try to keep information correct but cannot promise it is complete or current, especially after game updates. Use the <a href=\"#/contact\">contact page</a> to report an error.</p>\n    </article>\n  </div>"
+ }
+};
+})();
+
+/* ===== contact.js ===== */
+/* SNSI MAKER — contact form. Stores messages in Supabase (insert-only for the public),
+   or falls back to the visitor's email app if only CONTACT_EMAIL is configured. */
+(function () {
+  'use strict';
+  const S = window.SNSI, U = S.util, store = S.store, cfg = S.config || {};
+  S.contactInit = function (root) {
+  const form = (root || document).querySelector('#contact-form');
+  if (!form) return;
+  const openedAt = Date.now();
+  const status = form.querySelector('#contact-status');
+  const btn = form.querySelector('button[type=submit]');
+  const email = (cfg.CONTACT_EMAIL || '').trim();
+  const mode = store.configured ? 'db' : email ? 'mailto' : 'none';
+
+  const say = (msg, kind) => { status.textContent = msg; status.className = 'notice ' + (kind === 'ok' ? 'notice-ok' : kind === 'err' ? 'notice-err' : 'notice-demo'); status.hidden = false; };
+
+  const direct = (root || document).querySelector('#contact-direct');
+  if (direct) direct.innerHTML = email ? `Email: <a href="mailto:${U.esc(email)}">${U.esc(email)}</a>` : 'The site owner has not published a contact email yet.';
+
+  if (mode === 'none') {
+    btn.disabled = true;
+    say('The contact form is not connected yet. The site owner needs to set up the database or a contact email in the site configuration.', 'demo');
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.hidden = true;
+    const fd = new FormData(form);
+    if (Date.now() - openedAt < 3000) return say('Please take a moment to write your message, then try again.', 'err'); // too fast = bot
+    if (fd.get('website')) { say('Thanks! Your message was sent.', 'ok'); form.reset(); return; } // honeypot: silently drop bots
+    const name = String(fd.get('name') || '').trim();
+    const from = String(fd.get('email') || '').trim();
+    const message = String(fd.get('message') || '').trim();
+    if (name.length < 2 || name.length > 80) return say('Please enter your name (2–80 characters).', 'err');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(from) || from.length > 120) return say('Please enter a valid email address.', 'err');
+    if (message.length < 10 || message.length > 1000) return say('Your message must be 10–1000 characters.', 'err');
+
+    if (mode === 'mailto') {
+      const body = `${message}\n\n— ${name} (${from})`;
+      location.href = `mailto:${email}?subject=${encodeURIComponent('SNSI MAKER contact')}&body=${encodeURIComponent(body)}`;
+      return say('Your email app should open with the message ready to send.', 'ok');
+    }
+    btn.disabled = true;
+    try {
+      const sb = await store.client();
+      const { error } = await sb.from('contact_messages').insert({ name, email: from, message });
+      if (error) throw error;
+      form.reset();
+      say('Thanks! Your message was sent.', 'ok');
+    } catch (err) {
+      if (err && /rate_limited/i.test(err.message || '')) say('Too many messages sent. Please wait a while and try again.', 'err');
+      else say('Sorry, the message could not be sent right now. Please try again later.', 'err');
+    } finally { btn.disabled = false; }
+  });
+  };
+})();
+
+/* ===== app.js ===== */
+/* ==========================================================================
+   SNSI MAKER — public app: router + Home, Phones, Phone details, Maker.
+   Hash routing (#/phones) keeps it working on any static host with no
+   server rewrite rules. Admin lives in admin.js.
+   ========================================================================== */
+(function () {
+  'use strict';
+  const S = window.SNSI, U = S.util, store = S.store;
+  const esc = U.esc, icon = U.icon;
+  const view = () => document.getElementById('app');
+  let cleanups = [];
+  const onCleanup = (fn) => cleanups.push(fn);
+
+  /* ------------------------------------------------------------------ helpers */
+  function short(p) {
+    const b = store.brand(p.brandId);
+    if (b && p.name.toLowerCase().startsWith(b.name.toLowerCase() + ' ')) return p.name.slice(b.name.length + 1);
+    return p.name;
+  }
+  const statusBadge = (p) => store.hasVerified(p.id) ? '<span class="badge badge-ok">Verified</span>' : '';
+  function phoneCard(p) {
+    const b = store.brand(p.brandId);
+    return `<a class="phone-card" href="#/phone/${esc(p.id)}">
+      <span class="pc-brand">${esc(b ? b.name : '')}</span>
+      <h3>${esc(short(p))}</h3>
+      <span class="pc-meta"><span class="badge badge-cat">${esc(store.catLabel(p.category))}</span>${statusBadge(p)}</span>
+      <span class="pc-go">View settings ${icon('arrow')}</span></a>`;
+  }
+  function notFound(el, what) {
+    U.setMeta('Not found');
+    el.innerHTML = `<div class="container page-wrap"><div class="empty-state" style="margin-top:3rem"><h3>${esc(what || 'Page')} not found</h3><p>It may have been removed or the link is wrong.</p><a class="btn btn-primary" href="#/phones">Browse all phones</a></div></div>`;
+  }
+
+  /* --------------------------------------------------------------- search box */
+  function bindSearch(form) {
+    const input = form.querySelector('input');
+    const list = form.querySelector('.suggest');
+    let items = [], idx = -1;
+    const close = () => { list.hidden = true; idx = -1; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); };
+    const paint = () => {
+      list.innerHTML = items.length
+        ? items.map((p, i) => `<li role="option" id="sg-${i}" data-id="${esc(p.id)}" class="${i === idx ? 'active' : ''}" aria-selected="${i === idx}"><span>${esc(p.name)}</span><small>${esc(store.catLabel(p.category))}</small></li>`).join('')
+        : '<li class="empty" role="presentation">No phone found — try another name or check the spelling</li>';
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+      if (idx >= 0) input.setAttribute('aria-activedescendant', 'sg-' + idx); else input.removeAttribute('aria-activedescendant');
+    };
+    input.addEventListener('input', () => {
+      if (!input.value.trim()) return close();
+      items = store.search(input.value).slice(0, 6); idx = -1; paint();
+    });
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' && items.length) { e.preventDefault(); idx = (idx + 1) % items.length; paint(); }
+      else if (e.key === 'ArrowUp' && items.length) { e.preventDefault(); idx = (idx - 1 + items.length) % items.length; paint(); }
+      else if (e.key === 'Escape') close();
+    });
+    list.addEventListener('mousedown', (e) => {
+      const li = e.target.closest('li[data-id]');
+      if (li) { e.preventDefault(); location.hash = '#/phone/' + li.dataset.id; }
+    });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (idx >= 0 && items[idx]) location.hash = '#/phone/' + items[idx].id;
+      else location.hash = '#/phones' + (input.value.trim() ? '?q=' + encodeURIComponent(input.value.trim()) : '');
+    });
+    const away = (e) => { if (!form.contains(e.target)) close(); };
+    document.addEventListener('click', away);
+    onCleanup(() => document.removeEventListener('click', away));
+  }
+
+  /* --------------------------------------------------------------------- HOME */
+  function renderHome(el) {
+    U.setMeta('', 'Find Free Fire sensitivity settings for your phone. Search 14 brands — Samsung, Vivo, OPPO, Realme, Redmi, Xiaomi, POCO, iQOO, OnePlus, Motorola, TECNO, Infinix, Nothing and Apple.');
+    const brands = store.brands().slice().sort((a, b) => a.sort - b.sort);
+    const feat = store.phones().filter((p) => p.featured).slice(0, 8);
+    const ups = store.updates().slice(0, 4);
+    el.innerHTML = `
+      <section class="hero"><div class="container">
+        <p class="eyebrow fade-up">Free Fire sensitivity database</p>
+        <h1 class="hero-title fade-up">Find your <span>perfect</span> sensitivity</h1>
+        <p class="hero-sub fade-up">Search your phone model, copy General, Red Dot, 2X, 4X, Sniper and Free Look values in one tap — or build your own in the custom maker.</p>
+        <form class="search-box fade-up" role="search" data-search autocomplete="off">
+          <div class="search-field">
+            ${icon('search')}
+            <label for="hero-q" class="sr-only">Search your phone model</label>
+            <input id="hero-q" type="search" placeholder="Search phone model — e.g. Redmi Note 13 Pro" role="combobox" aria-expanded="false" aria-controls="hero-suggest" aria-autocomplete="list" autocomplete="off" enterkeyhint="search">
+            <button class="btn btn-primary" type="submit">Search</button>
+          </div>
+          <ul class="suggest" id="hero-suggest" role="listbox" aria-label="Matching phones" hidden></ul>
+        </form>
+        <div class="hero-actions">
+          <a class="btn btn-ghost" href="#/phones">${icon('bolt')} Browse all phones</a>
+          <a class="btn btn-ghost" href="#/maker">${icon('edit')} Custom maker</a>
+        </div>
+        <div class="hero-stats" aria-label="Database statistics">
+          <div class="stat"><b>${brands.length}</b><span>Brands</span></div>
+          <div class="stat"><b>${store.phones().length}</b><span>Phone models</span></div>
+          <div class="stat"><b>${store.verifiedCount()}</b><span>Verified</span></div>
+        </div>
+      </div></section>
+
+      <section class="section"><div class="container">
+        <div class="section-head"><h2>Popular smartphone brands</h2><a href="#/phones">All phones ${icon('arrow')}</a></div>
+        <div class="brand-grid">
+          ${brands.map((b) => `<a class="brand-card" href="#/phones?brand=${esc(b.id)}"><span class="mono" aria-hidden="true">${esc(b.name.charAt(0).toUpperCase())}</span><span><strong>${esc(b.name)}</strong><small>${store.phonesByBrand(b.id).length} models</small></span></a>`).join('')}
+        </div>
+      </div></section>
+
+      ${feat.length ? `<section class="section"><div class="container">
+        <div class="section-head"><h2>Featured phone models</h2><a href="#/phones">See more ${icon('arrow')}</a></div>
+        <div class="phone-grid">${feat.map(phoneCard).join('')}</div>
+      </div></section>` : ''}
+
+      <section class="section"><div class="container">
+        <div class="section-head"><h2>Latest sensitivity updates</h2></div>
+        ${ups.length ? `<div class="timeline">${ups.map((u) => {
+          const p = u.phoneId && store.phone(u.phoneId);
+          return `<article class="update"><time datetime="${esc(String(u.date).slice(0, 10))}">${esc(U.fmtDate(u.date))}</time>
+            <h3>${esc(u.title)} </h3>
+            ${u.body ? `<p>${esc(u.body)}</p>` : ''}
+            ${p ? `<a href="#/phone/${esc(p.id)}">${esc(p.name)} ${icon('arrow')}</a>` : ''}</article>`;
+        }).join('')}</div>` : '<div class="empty-state">No updates published yet.</div>'}
+      </div></section>
+
+      <div class="container"><div class="cta-band">
+        <h2>Want to tune it your way?</h2>
+        <p>Drag the sliders, preview your setup on the radar, then copy or share your own configuration.</p>
+        <a class="btn btn-primary" href="#/maker">Open custom sensitivity maker</a>
+      </div></div>`;
+    U.findAsset('hero').then((url) => {
+      const h = el.querySelector('.hero');
+      if (url && h) { h.style.backgroundImage = `linear-gradient(rgba(4,6,10,.72), rgba(4,6,10,.94)), url("${url}")`; h.style.backgroundSize = 'cover'; h.style.backgroundPosition = 'center'; }
+    });
+    bindSearch(el.querySelector('[data-search]'));
+  }
+
+  /* ------------------------------------------------------------------- PHONES */
+  function renderPhones(el, query) {
+    U.setMeta('Phone database', 'Browse Free Fire sensitivity settings by brand and phone model. Filter by brand, category or search the exact model.');
+    const f = { q: query.get('q') || '', brand: query.get('brand') || '', cat: query.get('cat') || '' };
+    if (f.brand && !store.brand(f.brand)) f.brand = '';
+    el.innerHTML = `
+      <div class="container page-wrap">
+        <div class="page-head"><p class="eyebrow">Phone database</p><h1>Find your device</h1></div>
+        <div class="toolbar">
+          <div class="toolbar-search"><label class="sr-only" for="pf-q">Search exact phone model</label>${icon('search')}
+            <input id="pf-q" type="search" placeholder="Search exact model…" value="${esc(f.q)}" autocomplete="off" enterkeyhint="search"></div>
+          <div><label class="sr-only" for="pf-cat">Category</label>
+            <select id="pf-cat"><option value="">All categories</option>${store.CATS.map((c) => `<option value="${c.id}" ${f.cat === c.id ? 'selected' : ''}>${c.label}</option>`).join('')}</select></div>
+        </div>
+        <div class="chips" role="group" aria-label="Filter by brand" id="pf-brands">
+          <button class="chip" type="button" data-brand="" aria-pressed="${!f.brand}">All brands</button>
+          ${store.brands().slice().sort((a, b) => a.sort - b.sort).map((b) => `<button class="chip" type="button" data-brand="${esc(b.id)}" aria-pressed="${f.brand === b.id}">${esc(b.name)}</button>`).join('')}
+        </div>
+        <p class="result-count" id="pf-count" aria-live="polite"></p>
+        <div id="pf-results"></div>
+      </div>`;
+    const results = el.querySelector('#pf-results'), count = el.querySelector('#pf-count');
+    const qEl = el.querySelector('#pf-q'), catEl = el.querySelector('#pf-cat');
+
+    const paint = () => {
+      const list = store.search(f.q, { brand: f.brand, cat: f.cat });
+      const qs = new URLSearchParams();
+      if (f.q) qs.set('q', f.q); if (f.brand) qs.set('brand', f.brand); if (f.cat) qs.set('cat', f.cat);
+      // Keep the address bar in sync, but never let this break filtering (sandboxed frames refuse history changes).
+      try { history.replaceState(null, '', '#/phones' + (qs.toString() ? '?' + qs : '')); } catch (e) { /* ignore */ }
+      count.textContent = `${list.length} ${list.length === 1 ? 'phone' : 'phones'} found`;
+      if (!list.length) {
+        results.innerHTML = `<div class="empty-state"><h3>No phones match your search</h3><p>Try a shorter name (for example “note 13”), another brand, or clear the filters.</p><button class="btn btn-ghost" type="button" id="pf-clear">Clear filters</button></div>`;
+        return;
+      }
+      if (f.q) { results.innerHTML = `<div class="phone-grid">${list.map(phoneCard).join('')}</div>`; return; }
+      const byBrand = new Map();
+      list.forEach((p) => { if (!byBrand.has(p.brandId)) byBrand.set(p.brandId, []); byBrand.get(p.brandId).push(p); });
+      results.innerHTML = store.brands().slice().sort((a, b) => a.sort - b.sort).filter((b) => byBrand.has(b.id)).map((b) => {
+        const ps = byBrand.get(b.id);
+        const cats = store.CATS.map((c) => [c, ps.filter((p) => p.category === c.id)]).filter(([, a]) => a.length);
+        return `<section class="brand-group"><h2>${esc(b.name)} <small>${ps.length} models</small></h2>
+          ${cats.map(([c, a]) => `<h3 class="cat-title">${esc(c.label)}</h3><div class="phone-grid">${a.map(phoneCard).join('')}</div>`).join('')}</section>`;
+      }).join('');
+    };
+    qEl.addEventListener('input', U.debounce(() => { f.q = qEl.value; paint(); }, 120));
+    catEl.addEventListener('change', () => { f.cat = catEl.value; paint(); });
+    el.querySelector('#pf-brands').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-brand]'); if (!b) return;
+      f.brand = b.dataset.brand;
+      el.querySelectorAll('#pf-brands .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.brand === f.brand)));
+      paint();
+    });
+    results.addEventListener('click', (e) => {
+      if (e.target.id !== 'pf-clear') return;
+      f.q = f.brand = f.cat = ''; qEl.value = ''; catEl.value = '';
+      el.querySelectorAll('#pf-brands .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.brand === '')));
+      paint();
+    });
+    paint();
+  }
+
+  /* ------------------------------------------------------------ PHONE DETAILS */
+  function renderPhone(el, id) {
+    const p = store.phone(id);
+    if (!p) return notFound(el, 'Phone');
+    const b = store.brand(p.brandId);
+    const c = store.configFor(p);
+    const verified = c.status === 'verified';
+    U.setMeta(`${p.name} Free Fire sensitivity`, `Free Fire sensitivity settings for ${p.name}: General, Red Dot, 2X, 4X, Sniper Scope and Free Look.`);
+    const related = store.phonesByBrand(p.brandId).filter((x) => x.id !== p.id).slice(0, 4);
+    const updated = U.fmtDate(c.updatedAt);
+    el.innerHTML = `
+      <div class="container page-wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a> / <a href="#/phones">Phones</a> / <a href="#/phones?brand=${esc(p.brandId)}">${esc(b.name)}</a></nav>
+        <div class="phone-title"><h1>${esc(p.name)}</h1>
+          <span class="badge badge-cat">${esc(store.catLabel(p.category))}</span>
+          ${verified ? '<span class="badge badge-ok">Verified</span>' : ''}</div>
+        ${verified
+          ? `<div class="notice notice-ok">${icon('info')}<div>Tested settings${c.testedBy ? ' by ' + esc(c.testedBy) : ''}. Results can still vary by game version, refresh rate and personal play style.${c.notes ? ' <br>' + esc(c.notes) : ''}</div></div>`
+          : `<div class="notice">${icon('info')}<div><b>Starting values.</b> Suggested settings to begin with &mdash; not individually tested on ${esc(p.name)} yet. Fine-tune them in the <a href="#/maker?phone=${esc(p.id)}">Sensitivity Maker</a> to suit your play style.</div></div>`}
+        <div class="results-grid" id="rc-grid">
+          ${store.KEYS.map((k) => `<article class="result-card fade-up">
+            <div class="rc-top"><span class="rc-label">${k.label}</span>
+              <button class="btn btn-ghost btn-sm" type="button" data-copy-one="${k.key}" aria-label="Copy ${k.label} value">${icon('copy')}<span>Copy</span></button></div>
+            <div class="rc-value">${c.values[k.key]}<small> / 100</small></div>
+            <div class="meter" role="img" aria-label="${k.label} ${c.values[k.key]} out of 100"><i style="--v:${c.values[k.key]}%"></i></div></article>`).join('')}
+        </div>
+        <div class="info-grid">
+          <div class="info"><span>Device model</span><b>${esc(p.name)}</b></div>
+          <div class="info"><span>Recommended DPI</span><b>${esc(store.dpiLabel(c))}</b></div>
+          <div class="info"><span>Fire button size</span><b>${c.fireSize}% <small class="muted">suggested</small></b></div>
+          <div class="info"><span>Last updated</span><b>${esc(updated)}</b></div>
+        </div>
+        <div class="action-row">
+          <button class="btn btn-primary" type="button" id="copy-all">${icon('copy')}<span>Copy all settings</span></button>
+          <a class="btn btn-blue" href="#/maker?phone=${esc(p.id)}">${icon('edit')} Tweak in maker</a>
+          <a class="btn btn-ghost" href="#/phones?brand=${esc(p.brandId)}">More ${esc(b.name)} phones</a>
+        </div>
+        ${related.length ? `<div class="section-head" style="margin-top:2rem"><h2>More from ${esc(b.name)}</h2></div><div class="phone-grid">${related.map(phoneCard).join('')}</div>` : ''}
+      </div>`;
+    el.querySelector('#copy-all').addEventListener('click', (e) => U.copyWithFeedback(e.currentTarget, store.settingsText(p, c), 'All settings copied'));
+    el.querySelector('#rc-grid').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-copy-one]'); if (!btn) return;
+      const k = store.KEYS.find((x) => x.key === btn.dataset.copyOne);
+      U.copyWithFeedback(btn, `${k.label}: ${c.values[k.key]}`, `${k.label} copied`);
+    });
+  }
+
+  /* ------------------------------------------------------------------- MAKER */
+  const MK_STORE = 'snsi.maker.v1';
+  const MK_DEFAULT = () => ({ values: { general: 50, redDot: 50, scope2x: 50, scope4x: 50, sniper: 50, freeLook: 50 }, fireSize: 50, dpi: '' });
+
+  function radar(values) {
+    const cx = 150, cy = 150, R = 92, n = store.KEYS.length;
+    const ang = (i) => (-90 + i * (360 / n)) * Math.PI / 180;
+    const pt = (i, r) => [cx + r * Math.cos(ang(i)), cy + r * Math.sin(ang(i))];
+    const rings = [25, 50, 75, 100].map((pc) => `<polygon class="ring" points="${store.KEYS.map((_, i) => pt(i, R * pc / 100).map((v) => v.toFixed(1)).join(',')).join(' ')}"/>`).join('');
+    const axes = store.KEYS.map((_, i) => { const [x, y] = pt(i, R); return `<line class="axis" x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`; }).join('');
+    const shapePts = store.KEYS.map((k, i) => pt(i, R * values[k.key] / 100).map((v) => v.toFixed(1)).join(',')).join(' ');
+    const dots = store.KEYS.map((k, i) => { const [x, y] = pt(i, R * values[k.key] / 100); return `<circle class="dot" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.5"/>`; }).join('');
+    const labels = store.KEYS.map((k, i) => {
+      const [x, y] = pt(i, R + 20); const cs = Math.cos(ang(i));
+      const anchor = cs > 0.3 ? 'start' : cs < -0.3 ? 'end' : 'middle';
+      return `<text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="${anchor}">${k.label} <tspan class="val">${values[k.key]}</tspan></text>`;
+    }).join('');
+    return `<svg class="radar" viewBox="-40 10 380 290" role="img" aria-label="Radar chart of your sensitivity values">${rings}${axes}<polygon class="shape" points="${shapePts}"/>${dots}${labels}</svg>`;
+  }
+
+  function renderMaker(el, query) {
+    U.setMeta('Custom sensitivity maker', 'Build your own Free Fire sensitivity: adjust General, Red Dot, 2X, 4X, Sniper and Free Look, preview the shape, then copy or share it.');
+    let state = MK_DEFAULT();
+    let note = '';
+    try {
+      const saved = JSON.parse(localStorage.getItem(MK_STORE) || 'null');
+      if (saved && saved.values) state = Object.assign(MK_DEFAULT(), saved, { values: Object.assign(MK_DEFAULT().values, saved.values) });
+    } catch (e) { /* storage unavailable */ }
+    // Never trust stored data: coerce everything to safe numbers before it reaches the page.
+    const safeNum = (v, d, a, b) => { const n = Number(v); return Number.isFinite(n) ? U.clamp(Math.round(n), a, b) : d; };
+    store.KEYS.forEach((k) => { state.values[k.key] = safeNum(state.values[k.key], 50, 0, 100); });
+    state.fireSize = safeNum(state.fireSize, 50, 20, 100);
+    state.dpi = String(state.dpi == null ? '' : state.dpi).replace(/[^0-9]/g, '').slice(0, 4);
+    const qv = (query.get('v') || '').split(',').map(Number);
+    if (qv.length === 6 && qv.every((n) => Number.isFinite(n))) {
+      store.KEYS.forEach((k, i) => { state.values[k.key] = U.clamp(Math.round(qv[i]), 0, 100); });
+      if (query.get('f')) state.fireSize = U.clamp(Math.round(Number(query.get('f')) || 50), 20, 100);
+    } else if (query.get('phone') && store.phone(query.get('phone'))) {
+      const p = store.phone(query.get('phone')), c = store.configFor(p);
+      store.KEYS.forEach((k) => { state.values[k.key] = c.values[k.key]; });
+      state.fireSize = c.fireSize; state.dpi = c.dpi || '';
+      note = `Started from ${p.name}.`;
+    }
+    const byBrand = store.brands().slice().sort((a, b) => a.sort - b.sort).map((b) => [b, store.phonesByBrand(b.id)]).filter(([, a]) => a.length);
+
+    el.innerHTML = `
+      <div class="container page-wrap">
+        <div class="page-head"><p class="eyebrow">Custom sensitivity maker</p><h1>Build your own</h1>
+          <p class="muted" style="margin-top:.6rem;max-width:40rem">Slide each value, watch the preview, then copy it. Your setup is remembered on this device.</p></div>
+        <div class="notice notice-demo" id="mk-note" ${note ? '' : 'hidden'}>${icon('info')}<div>${esc(note)}</div></div>
+        <div class="maker">
+          <section class="panel" aria-labelledby="mk-h">
+            <h2 id="mk-h" class="sr-only">Sensitivity controls</h2>
+            <label class="field" for="mk-preset"><span>Start from a phone (optional)</span>
+              <select id="mk-preset"><option value="">— Choose a phone —</option>
+              ${byBrand.map(([b, ps]) => `<optgroup label="${esc(b.name)}">${ps.map((p) => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select></label>
+            ${store.KEYS.map((k) => `<div class="slider-row"><label for="rg-${k.key}">${k.label}</label>
+              <input type="range" id="rg-${k.key}" min="0" max="100" step="1" data-k="${k.key}">
+              <input type="number" id="nm-${k.key}" min="0" max="100" step="1" inputmode="numeric" data-k="${k.key}" aria-label="${k.label} value"></div>`).join('')}
+            <div class="slider-row"><label for="rg-fire">Fire button size (%)</label>
+              <input type="range" id="rg-fire" min="20" max="100" step="1">
+              <input type="number" id="nm-fire" min="20" max="100" step="1" inputmode="numeric" aria-label="Fire button size percent"></div>
+            <label class="field" for="mk-dpi"><span>DPI (optional)</span>
+              <input id="mk-dpi" type="number" min="100" max="1000" inputmode="numeric" placeholder="Leave empty if unknown"></label>
+            <div class="maker-actions">
+              <button class="btn btn-primary" type="button" id="mk-copy">${icon('copy')}<span>Copy settings</span></button>
+              <button class="btn btn-blue" type="button" id="mk-share">${icon('link')}<span>Copy share link</span></button>
+              <button class="btn btn-ghost" type="button" id="mk-reset">${icon('reset')}<span>Reset</span></button>
+            </div>
+          </section>
+          <aside class="panel preview" aria-labelledby="pv-h">
+            <h2 id="pv-h" class="eyebrow" style="margin:0">Live preview</h2>
+            <div id="mk-radar"></div>
+            <div class="phone-mock" aria-hidden="true"><div class="fire-btn" id="mk-fire">FIRE</div></div>
+            <ul class="summary" id="mk-summary"></ul>
+          </aside>
+        </div>
+      </div>`;
+
+    const $ = (s) => el.querySelector(s);
+    const setP = (inp) => inp.style.setProperty('--p', ((inp.value - inp.min) / (inp.max - inp.min) * 100) + '%');
+    const save = () => { try { localStorage.setItem(MK_STORE, JSON.stringify(state)); } catch (e) { /* ignore */ } };
+    const text = () => {
+      const lines = ['SNSI MAKER | Custom sensitivity'];
+      store.KEYS.forEach((k) => lines.push(`${k.label}: ${state.values[k.key]}`));
+      lines.push(`Fire Button Size: ${state.fireSize}%`);
+      if (state.dpi) lines.push(`DPI: ${state.dpi}`);
+      return lines.join('\n');
+    };
+    const paint = () => {
+      $('#mk-radar').innerHTML = radar(state.values);
+      $('#mk-summary').innerHTML = store.KEYS.map((k) => `<li><span>${k.label}</span><b>${state.values[k.key]}</b></li>`).join('') + `<li><span>Fire button</span><b>${state.fireSize}%</b></li>${state.dpi ? `<li><span>DPI</span><b>${esc(state.dpi)}</b></li>` : ''}`;
+      const px = Math.round(26 + state.fireSize * 0.5);
+      const fb = $('#mk-fire'); fb.style.width = px + 'px'; fb.style.height = px + 'px';
+    };
+    const sync = () => {
+      store.KEYS.forEach((k) => { const r = $('#rg-' + k.key), n = $('#nm-' + k.key); r.value = n.value = state.values[k.key]; setP(r); });
+      const rf = $('#rg-fire'); rf.value = $('#nm-fire').value = state.fireSize; setP(rf);
+      $('#mk-dpi').value = state.dpi || '';
+      paint(); save();
+    };
+    el.querySelectorAll('[data-k]').forEach((inp) => inp.addEventListener('input', () => {
+      if (inp.value === '') return;
+      const v = U.clamp(Math.round(Number(inp.value)), 0, 100);
+      state.values[inp.dataset.k] = v;
+      const r = $('#rg-' + inp.dataset.k), n = $('#nm-' + inp.dataset.k);
+      if (inp.type === 'range') n.value = v; else r.value = v;
+      setP(r); paint(); save();
+    }));
+    const onFire = (inp) => inp.addEventListener('input', () => {
+      if (inp.value === '') return;
+      state.fireSize = U.clamp(Math.round(Number(inp.value)), 20, 100);
+      $('#rg-fire').value = $('#nm-fire').value = state.fireSize; setP($('#rg-fire')); paint(); save();
+    });
+    onFire($('#rg-fire')); onFire($('#nm-fire'));
+    $('#mk-dpi').addEventListener('input', (e) => { state.dpi = e.target.value; paint(); save(); });
+    $('#mk-preset').addEventListener('change', (e) => {
+      const p = store.phone(e.target.value); if (!p) return;
+      const c = store.configFor(p);
+      store.KEYS.forEach((k) => { state.values[k.key] = c.values[k.key]; });
+      state.fireSize = c.fireSize; state.dpi = c.dpi || '';
+      sync();
+      U.toast(c.status === 'verified' ? `Loaded ${p.name}` : `Loaded ${p.name}`);
+    });
+    $('#mk-copy').addEventListener('click', (e) => U.copyWithFeedback(e.currentTarget, text(), 'Settings copied'));
+    $('#mk-share').addEventListener('click', (e) => {
+      const base = location.href.split('#')[0];
+      const link = `${base}#/maker?v=${store.KEYS.map((k) => state.values[k.key]).join(',')}&f=${state.fireSize}`;
+      U.copyWithFeedback(e.currentTarget, link, 'Share link copied');
+    });
+    $('#mk-reset').addEventListener('click', () => {
+      state = MK_DEFAULT(); $('#mk-preset').value = '';
+      try { localStorage.removeItem(MK_STORE); } catch (e) { /* ignore */ }
+      sync(); U.toast('Reset to defaults');
+    });
+    sync();
+  }
+
+  /* ------------------------------------------------------------------- ROUTER */
+  function demoBar() {
+    const bar = document.getElementById('demo-bar'); if (!bar) return;
+    let msg = '';
+    if (store.configured && store.error()) msg = '<b>OFFLINE</b> — ' + esc(store.error());
+    bar.innerHTML = msg ? `<div class="demo-bar"><div class="container">${msg}</div></div>` : '';
+  }
+
+  function highlight(path) {
+    const key = path === '/' ? 'home' : path.startsWith('/phone') ? 'phones' : path.startsWith('/maker') ? 'maker' : path.slice(1);
+    document.querySelectorAll('#site-nav a').forEach((a) => {
+      if (a.dataset.nav === key) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  }
+
+  function route() {
+    cleanups.splice(0).forEach((fn) => { try { fn(); } catch (e) { /* ignore */ } });
+    const { path, query } = U.parseHash();
+    const el = view();
+    highlight(path);
+    let m;
+    if (path === '/') renderHome(el);
+    else if (path === '/phones') renderPhones(el, query);
+    else if ((m = path.match(/^\/phone\/([a-z0-9-]+)\/?$/))) renderPhone(el, m[1]);
+    else if (path === '/maker') renderMaker(el, query);
+    else if (path === '/admin') {
+      U.setMeta('Admin');
+      const r = S.admin && S.admin.render(el);
+      if (r && r.then) r.then((fn) => { if (typeof fn === 'function') onCleanup(fn); });
+    } else if (S.pages && /^\/(about|contact|privacy|terms|disclaimer)$/.test(path) && S.pages[path.slice(1)]) {
+      const pg = S.pages[path.slice(1)];
+      U.setMeta(pg.title, pg.desc);
+      el.innerHTML = pg.html;
+      if (path === '/contact' && S.contactInit) S.contactInit(el);
+    } else notFound(el);
+    el.classList.remove('fade-up'); void el.offsetWidth; el.classList.add('fade-up');
+    window.scrollTo(0, 0);
+    const main = document.getElementById('main'); if (main) main.focus({ preventScroll: true });
+  }
+
+  function boot() {
+    view().innerHTML = '<div class="container"><div class="skeleton"></div><div class="skeleton"></div></div>';
+    let ready = false;
+    store.init().then(() => { ready = true; demoBar(); route(); });
+    window.addEventListener('hashchange', () => { if (ready) route(); });
+    S.app = { refresh() { return store.reload().then(() => { demoBar(); }); } };
+  }
+  boot();
+})();
+</script>
+</body>
+</html>
